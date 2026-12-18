@@ -1,0 +1,17 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+SwordArtsParam,101,1,useMagicPoint_L2,9,scale,0.8,Impaling Thrust
+SwordArtsParam,102,1,useMagicPoint_L2,16,scale,0.8,Piercing Fang
+SwordArtsParam,106,1,useMagicPoint_L2,5,scale,0.8,Stamp (Upward Cut)
+SwordArtsParam,106,1,useMagicPoint_R2,8,scale,0.8,Stamp (Upward Cut)
+SwordArtsParam,107,1,useMagicPoint_L2,5,scale,0.8,Stamp (Sweep)
+SwordArtsParam,107,1,useMagicPoint_R2,8,scale,0.8,Stamp (Sweep)
+SwordArtsParam,115,1,useMagicPoint_R1,6,scale,0.8,Square Off
+SwordArtsParam,115,1,useMagicPoint_R2,8,scale,0.8,Square Off
+SwordArtsParam,116,1,useMagicPoint_L2,16,scale,0.8,Giant Hunt
+SwordArtsParam,402,1,useMagicPoint_R1,6,scale,0.8,Mighty Shot
+SwordArtsParam,402,1,useMagicPoint_R2,6,scale,0.8,Mighty Shot
+SwordArtsParam,404,1,useMagicPoint_R1,8,scale,0.8,Enchanted Shot
+SwordArtsParam,404,1,useMagicPoint_R2,8,scale,0.8,Enchanted Shot
+SwordArtsParam,405,1,useMagicPoint_R1,3,scale,0.8,Sky Shot
+SwordArtsParam,405,1,useMagicPoint_R2,3,scale,0.8,Sky Shot
+SwordArtsParam,5590,1,useMagicPoint_L2,9,scale,0.8,Impaling Thrust

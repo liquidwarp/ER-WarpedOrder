@@ -1,0 +1,262 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+SpEffectParam,987655,1,iconId,20210,set,-1,Humanoid boss health multiplier
+SpEffectParam,987655,1,staminaRecoverChangeSpeed,8,set,0,Humanoid boss health multiplier
+SpEffectParam,987655,1,stateInfo,75,set,0,Humanoid boss health multiplier
+SpEffectParam,987655,1,maxHpRate,1,set,0.33,Humanoid boss health multiplier
+NpcParam,20300024,1,hp,1452,scale,0.33,"Rennala, Queen of the Full Moon / 14000801"
+NpcParam,20310024,1,hp,1703,scale,0.33,"Rennala, Queen of the Full Moon / 14000800"
+NpcParam,21000820,1,hp,731,scale,0.33,Black Knife Assassin (Boss) / 30050850
+NpcParam,21000830,1,hp,731,scale,0.33,Black Knife Assassin (Boss) / 1040520800
+NpcParam,21000930,1,hp,731,scale,0.33,Black Knife Assassin (Boss) / 31190800
+NpcParam,21001010,1,hp,731,scale,0.33,Black Knife Assassin (Limgrave Catacombs Boss) / 30110800
+NpcParam,21002922,1,hp,1307,scale,0.33,"Alecto, Black Knife Ringleader / 1033420800"
+NpcParam,21100072,1,hp,1588,scale,0.33,Beast Clergyman (Farum Azula) / 13000801
+NpcParam,21101072,1,hp,1588,scale,0.33,Maliketh (Farum Azula) / 13000800
+NpcParam,21200056,1,hp,2489,scale,0.33,"Malenia, Blade of Miquella / 15000800"
+NpcParam,21202056,1,hp,2489,scale,0.33,"Malenia, Blade of Miquella / 15000801"
+NpcParam,21300014,1,hp,2521,scale,0.33,"Margit, the Fell Omen / 10000850"
+NpcParam,21300534,1,hp,2521,scale,0.33,"Morgott, the Omen King / 11000800"
+NpcParam,21403050,1,hp,1625,scale,0.33,Fell Twin / 34140850
+NpcParam,21403150,1,hp,1350,scale,0.33,Fell Twin / 34140851
+NpcParam,21900078,1,hp,1893,scale,0.33,Radagon of the Golden Order / 19000810
+NpcParam,22000078,1,hp,3140,scale,0.33,Elden Beast / 19000800
+NpcParam,25000010,1,hp,840,scale,0.33,Crucible Knight (Limgrave Evergaol Boss) / 1042370800
+NpcParam,25000933,1,hp,840,scale,0.33,Crucible Knight Ordovis / 30100800
+NpcParam,25000941,1,hp,840,scale,0.33,Crucible Knight (Redmane Boss) / 1051360800
+NpcParam,25001066,1,hp,840,scale,0.33,Crucible Knight Siluria / 12030390
+NpcParam,25001933,1,hp,840,scale,0.33,Crucible Knight Ordovis (Auriza Boss) / 30100801
+NpcParam,30500051,1,hp,2834,scale,0.33,Commander Niall / 1051570800
+NpcParam,30500140,1,hp,2834,scale,0.33,Commander O'Neil / 1049380800
+NpcParam,31000010,1,hp,1507,scale,0.33,Bell Bearing Hunter (Limgrave) / 1042380850
+NpcParam,31000020,1,hp,1507,scale,0.33,Bell Bearing Hunter / 1037460800
+NpcParam,31000033,1,hp,1507,scale,0.33,Bell Bearing Hunter / 1043530800
+NpcParam,31000042,1,hp,1507,scale,0.33,Bell Bearing Hunter / 1048410800
+NpcParam,31000931,1,hp,1507,scale,0.33,Elemer of the Briar (Shaded Castle) / 1039540800
+NpcParam,31500010,1,hp,1006,scale,0.33,Night's Cavalry (Limgrave Boss) / 1043370340
+NpcParam,31500020,1,hp,1006,scale,0.33,Night's Cavalry / 1036480340 1039430340
+NpcParam,31500042,1,hp,1006,scale,0.33,Night's Cavalry / 1052410850
+NpcParam,31500050,1,hp,1006,scale,0.33,Night's Cavalry / 1048510800
+NpcParam,31500052,1,hp,1006,scale,0.33,Night's Cavalry (Glaive) / 1248550800
+NpcParam,31501012,1,hp,1006,scale,0.33,Night's Cavalry (Weeping Peninsula Boss) / 1044320342
+NpcParam,31501030,1,hp,1006,scale,0.33,Night's Cavalry / 1039510800
+NpcParam,31501040,1,hp,1006,scale,0.33,Night's Cavalry / 1049370800
+NpcParam,31501052,1,hp,1006,scale,0.33,Night's Cavalry (Flail) / 1248550801
+NpcParam,31811024,1,hp,973,scale,0.33,Red Wolf of Radagon Sword (Archives) / 14000850
+NpcParam,31811032,1,hp,973,scale,0.33,Red Wolf of the Champion / 30090800
+NpcParam,32500033,1,hp,2036,scale,0.33,Draconic Tree Sentinel (Capital Outskirts) / 1045520800
+NpcParam,32510010,1,hp,1745,scale,0.33,Tree Sentinel (Limgrave) / 1042360800
+NpcParam,32510030,1,hp,1745,scale,0.33,Tree Sentinel (Altus Plateau) / 1041510801
+NpcParam,32511030,1,hp,1454,scale,0.33,Tree Sentinel - Torch (Altus Plateau) / 1041510800
+NpcParam,32520054,1,hp,1860,scale,0.33,"Loretta, Knight of the Haligtree / 15000850"
+NpcParam,32520921,1,hp,1860,scale,0.33,Royal Knight Loretta / 1035500800
+NpcParam,33000940,1,hp,339,scale,0.33,Nox Swordstress (Boss) / 1049390800
+NpcParam,33001940,1,hp,339,scale,0.33,Nox Monk (Boss) / 1049390801
+NpcParam,33500920,1,hp,352,scale,0.33,Crystalian (Boss) / 32020800
+NpcParam,33500930,1,hp,352,scale,0.33,Crystalian (Ringblade) / 32050800
+NpcParam,33500940,1,hp,698,scale,0.33,Putrid Crystalian (Ringblade) / 31110801
+NpcParam,33501920,1,hp,352,scale,0.33,Crystalian (Spear) / 31060801
+NpcParam,33501930,1,hp,352,scale,0.33,Crystalian (Spear) / 32050801
+NpcParam,33501940,1,hp,698,scale,0.33,Putrid Crystalian (Spear) / 31110800
+NpcParam,33502920,1,hp,352,scale,0.33,Crystalian (Staff) / 31060800
+NpcParam,33502940,1,hp,698,scale,0.33,Putrid Crystalian (Staff) / 31110802
+NpcParam,34000940,1,hp,1280,scale,0.33,Frenzied Grave Warden Duelist (Boss) / 31210800
+NpcParam,34000952,1,hp,1280,scale,0.33,Putrid Grave Warden Duelist (Boss) / 30190800
+NpcParam,34001110,1,hp,960,scale,0.33,Grave Warden Duelist (Boss) / 30040800
+NpcParam,34001133,1,hp,960,scale,0.33,Grave Warden Duelist (Auriza Boss) / 30130800
+NpcParam,34510912,1,hp,531,scale,0.33,Scaly Misbegotten (Morne Tunnel Boss) / 32000800
+NpcParam,34600913,1,hp,664,scale,0.33,Leonine Misbegotten (Castle Morne Boss) / 1043300800
+NpcParam,34600930,1,hp,664,scale,0.33,Misbegotten Warrior / 30120800
+NpcParam,34600941,1,hp,664,scale,0.33,Misbegotten Warrior / 1051360801
+NpcParam,34601952,1,hp,664,scale,0.33,Misbegotten Crusader / 31120800
+NpcParam,35500930,1,hp,582,scale,0.33,Sanguine Noble (Boss) / 1040530800
+NpcParam,35600030,1,hp,2033,scale,0.33,Godskin Apostle / 1042550800
+NpcParam,35600042,1,hp,2033,scale,0.33,Godskin Apostle / 34130800
+NpcParam,35600172,1,hp,1016,scale,0.33,Godskin Apostle {Godskin Duo) / 13000851
+NpcParam,35600950,1,hp,2033,scale,0.33,Godskin Apostle / 31220801
+NpcParam,35600972,1,hp,4015,scale,0.33,Godskin Apostle (Godskin Duo HP) / 13000850
+NpcParam,35700038,1,hp,2439,scale,0.33,Godskin Noble (Volcano Manor) / 16000850
+NpcParam,35700172,1,hp,1219,scale,0.33,Godskin Noble (Godskin Duo) / 13000852
+NpcParam,35700950,1,hp,2439,scale,0.33,Godskin Noble / 31220802
+NpcParam,36001920,1,hp,755,scale,0.33,Onyx Lord (Boss) / 1036500800
+NpcParam,36001933,1,hp,755,scale,0.33,Onyx Lord (Boss) / 34120800
+NpcParam,36640012,1,hp,305,scale,0.33,Cemetery Shade (Weeping Peninsula) / 30000800
+NpcParam,36640040,1,hp,305,scale,0.33,Cemetery Shade (Boss) / 30150800
+NpcParam,36640920,1,hp,305,scale,0.33,Cemetery Shade (Boss) / 30050800
+NpcParam,37011930,1,hp,184,scale,0.33,Perfumer Tricia / 30120801
+NpcParam,37040940,1,hp,630,scale,0.33,Battlemage Hugues (Boss) / 1049390850
+NpcParam,38000920,1,hp,437,scale,0.33,Cleanrot Knight (Boss) / 31040800
+NpcParam,38000940,1,hp,437,scale,0.33,Cleanrot Knight (Boss) / 31200800
+NpcParam,38001940,1,hp,437,scale,0.33,Cleanrot Knight (Boss) / 31200801
+NpcParam,38100932,1,hp,313,scale,0.33,Kindred of Rot (Boss) / 31070800
+NpcParam,38102932,1,hp,313,scale,0.33,Kindred of Rot (Boss) / 31070801
+NpcParam,39701910,1,hp,621,scale,0.33,Beastman of Farum Azula (Limgrave Cave Boss) / 31030800
+NpcParam,39701942,1,hp,621,scale,0.33,Armored Beastman of Farum Azula (Boss) / 31100800
+NpcParam,39702942,1,hp,250,scale,0.33,Azula Beastman (Boss) / 31100801
+NpcParam,40200920,1,hp,679,scale,0.33,Royal Revenant (Boss) / 1034480800
+NpcParam,41200910,1,hp,534,scale,0.33,Demi-Human Chief (Duo Boss) / 31150800 31150801
+NpcParam,41300032,1,hp,911,scale,0.33,Demi-Human Queen Maggie / 1037530800
+NpcParam,41301030,1,hp,1222,scale,0.33,Demi-Human Queen Gilika / 1038510800
+NpcParam,41301932,1,hp,1222,scale,0.33,Demi-Human Queen Margot / 31090800
+NpcParam,41402920,1,hp,380,scale,0.33,Spiritcaller Snail / 30030800
+NpcParam,41402950,1,hp,190,scale,0.33,Spiritcaller Snail / 31220800
+NpcParam,42600110,1,hp,1052,scale,0.33,Erdtree Burial Watchdog (Limgrave Catacombs) / 30020800
+NpcParam,42600512,1,hp,1052,scale,0.33,Erdtree Burial Watchdog (Impalers Catacombs) / 30010800
+NpcParam,42600940,1,hp,1052,scale,0.33,Erdtree Burial Watchdog (Minor Erdtree Catacombs) / 30140800
+NpcParam,42601920,1,hp,1052,scale,0.33,Erdtree Burial Watchdog (Cliffbottom Catacombs) / 30060800
+NpcParam,42601940,1,hp,1052,scale,0.33,Erdtree Burial Watchdog (Minor Erdtree Catacombs) / 30140801
+NpcParam,42602932,1,hp,1052,scale,0.33,Erdtree Burial Watchdog (Wyndham Catacombs) / 30070800
+NpcParam,42900010,1,hp,438,scale,0.33,Bloodhound Knight Darriwil / 1044350800
+NpcParam,42900920,1,hp,438,scale,0.33,Bloodhound Knight (Boss) / 31050800
+NpcParam,43113906,1,hp,192,scale,0.33,Soldier of Godrick (Boss) / 18000850
+NpcParam,43400910,1,hp,582,scale,0.33,Mad Pumpkin Head (Boss) / 1044360800
+NpcParam,43400940,1,hp,582,scale,0.33,Mad Pumpkin Head (Flail) / 1048400801
+NpcParam,43401940,1,hp,582,scale,0.33,Mad Pumpkin Head (Hammer) / 1048400800
+NpcParam,44700938,1,hp,1418,scale,0.33,Abductor Virgin (Boss) / 16000860
+NpcParam,44701938,1,hp,1418,scale,0.33,Abductor Virgin (Boss) / 16000861
+NpcParam,44800912,1,hp,1939,scale,0.33,Miranda Blossom / 31020800
+NpcParam,44800930,1,hp,1939,scale,0.33,Miranda the Blighted Bloom / 31180800
+NpcParam,45000010,1,hp,1639,scale,0.33,Flying Dragon Agheel (Limgrave) / 1043360800
+NpcParam,45000042,1,hp,1639,scale,0.33,Flying Dragon Greyll (Caelid) / 1052410800
+NpcParam,45010040,1,hp,5753,scale,0.33,Decaying Ekzykes (Caelid) / 1048370800
+NpcParam,45020920,1,hp,1639,scale,0.33,Glintstone Dragon Smarag / 1034450800
+NpcParam,45021920,1,hp,1639,scale,0.33,Glintstone Dragon Adula (first encounter) / 1034500800
+NpcParam,45021922,1,hp,1639,scale,0.33,Glintstone Dragon Adula / 1034420800
+NpcParam,45030050,1,hp,1639,scale,0.33,Borealis the Freezing Fog (Mountaintops) / 1054560800
+NpcParam,45102030,1,hp,1876,scale,0.33,Ancient Dragon Lansseax (Boss) / 1037510800 1041520800
+NpcParam,45110066,1,hp,3128,scale,0.33,Lichdragon Fortissax / 12030850
+NpcParam,45200072,1,hp,3782,scale,0.33,Dragonlord Placidusax / 13000830
+NpcParam,45800030,1,hp,1587,scale,0.33,Wormface (Boss) / 1041530800
+NpcParam,46010920,1,hp,1901,scale,0.33,Carian Knight Bols (Boss) / 1033450800
+NpcParam,46030910,1,hp,1135,scale,0.33,Stonedigger Troll (Boss) / 32010800
+NpcParam,46030930,1,hp,1135,scale,0.33,Stonedigger Troll (Boss) / 32040800
+NpcParam,46200062,1,hp,2708,scale,0.33,"Astel, Naturalborn of the Void / 12040800"
+NpcParam,46200952,1,hp,2708,scale,0.33,"Astel, Stars of Darkness (Snowfield Mine) / 32110800"
+NpcParam,46300912,1,hp,2585,scale,0.33,Runebear (Boss) / 31010800
+NpcParam,46400007,1,hp,2713,scale,0.33,Ulcerated Tree Spirit (Boss) / 18000800
+NpcParam,46400032,1,hp,2713,scale,0.33,Ulcerated Tree Spirit (Boss) / 1037540810
+NpcParam,46400942,1,hp,2713,scale,0.33,Putrid Tree Spirit (Boss) / 30160800
+NpcParam,46400950,1,hp,2713,scale,0.33,Ulcerated Tree Spirit (Boss) / 30180800
+NpcParam,46500060,1,hp,2239,scale,0.33,Dragonkin Soldier (Ice Lightning) (Nokstella) / 12010801
+NpcParam,46500160,1,hp,2239,scale,0.33,Dragonkin Soldier (Ice Lightning) / 12010802
+NpcParam,46500262,1,hp,1396,scale,0.33,Dragonkin Soldier (Lake of Rot) / 12010850
+NpcParam,46500265,1,hp,1396,scale,0.33,Dragonkin Soldier (Nokron) / 12020830
+NpcParam,46500960,1,hp,2239,scale,0.33,Dragonkin Soldier of Nokstella Healthbar (Boss) / 12010800
+NpcParam,46600910,1,hp,5236,scale,0.33,Guardian Golem (Limgrave Boss) / 31170800
+NpcParam,46700065,1,hp,1939,scale,0.33,Ancestor Spirit (Regal) / 12090800
+NpcParam,46700964,1,hp,1939,scale,0.33,Ancestor Spirit (Nonregal) / 12080800
+NpcParam,46800032,1,hp,3154,scale,0.33,Full-Grown Fallingstar Beast (Volcano Top) / 1036540800
+NpcParam,46801930,1,hp,1893,scale,0.33,Fallingstar Beast (Altus Plateau) / 1041500800
+NpcParam,46801940,1,hp,1893,scale,0.33,Fallingstar Beast (Sellia Tunnel) / 32080800
+NpcParam,46900008,1,hp,1146,scale,0.33,Grafted Scion (Boss) / 10010800
+NpcParam,47100038,1,hp,6284,scale,0.33,God-Devouring Serpent / 16000801
+NpcParam,47101038,1,hp,12216,scale,0.33,Rykard- Lord of Blasphemy / 16000800
+NpcParam,47200070,1,hp,1721,scale,0.33,Godfrey- First Elden Lord / 11050801
+NpcParam,47200134,1,hp,1721,scale,0.33,Godfrey- First Elden Lord (Phantom) / 11000850
+NpcParam,47210070,1,hp,3186,scale,0.33,Hoarah Loux / 11050800
+NpcParam,47300040,1,hp,2585,scale,0.33,Starscourge Radahn / 1052380800
+NpcParam,47500014,1,hp,3354,scale,0.33,Godrick the Grafted (Stormveil Castle) / 10000800
+NpcParam,47500030,1,hp,3354,scale,0.33,Godefroy the Grafted (Altus) / 1039500800
+NpcParam,47600050,1,hp,3489,scale,0.33,Fire Giant / 1052520801
+NpcParam,47601050,1,hp,6592,scale,0.33,Fire Giant / 1052520800
+NpcParam,47700165,1,hp,1745,scale,0.33,Valiant Gargoyle (Twinblade) (Nokron) / 12020801
+NpcParam,47700250,1,hp,1745,scale,0.33,Black Blade Kindred (Forbidden Lands) / 1049520800
+NpcParam,47701165,1,hp,1745,scale,0.33,Valiant Gargoyle (Nokron) / 12020800
+NpcParam,47701242,1,hp,1745,scale,0.33,Black Blade Kindred (Dragonbarrow - Bestial Sanctum) / 1051430800
+NpcParam,48000068,1,hp,2553,scale,0.33,"Mohg, Lord of Blood / 12050800"
+NpcParam,48001935,1,hp,2553,scale,0.33,"Mohg, the Omen (Sewers) / 35000800"
+NpcParam,48100012,1,hp,1745,scale,0.33,Erdtree Avatar (Weeping Peninsula Boss) / 1043330800
+NpcParam,48100020,1,hp,1745,scale,0.33,Erdtree Avatar (North Liurnia) / 1038480800
+NpcParam,48100150,1,hp,1745,scale,0.33,Erdtree Avatar (Giants Mountaintops) / 1052560800 1052560803
+NpcParam,48100920,1,hp,1745,scale,0.33,Erdtree Avatar (South Liurnia) / 1033430800
+NpcParam,48110040,1,hp,1745,scale,0.33,Putrid Erdtree Avatar / 1047400800
+NpcParam,48110042,1,hp,1745,scale,0.33,Putrid Erdtree Avatar / 1051400800
+NpcParam,48110052,1,hp,1745,scale,0.33,Putrid Erdtree Avatar (Snowfield) / 1050570850
+NpcParam,48200920,1,hp,429,scale,0.33,Omenkiller (Boss) / 1035420800
+NpcParam,48200930,1,hp,429,scale,0.33,Omenkiller (Boss Village) / 31180801
+NpcParam,49100026,1,hp,2968,scale,0.33,Magma Wyrm Makar (Boss) / 39200800
+NpcParam,49100032,1,hp,2968,scale,0.33,Magma Wyrm (Lava Lake Boss) / 1035530800
+NpcParam,49100940,1,hp,2968,scale,0.33,Magma Wyrm (Gael Tunnel Boss) / 32070800
+NpcParam,49110052,1,hp,3561,scale,0.33,Great Wyrm Theodorix (Boss) / 1050560800
+NpcParam,49500010,1,hp,1918,scale,0.33,Tibia Mariner (Limgrave) / 1045390800
+NpcParam,49500020,1,hp,1918,scale,0.33,Tibia Mariner (Boss) / 1039440800
+NpcParam,49500032,1,hp,1918,scale,0.33,Tibia Mariner (Boss) / 1038520340
+NpcParam,49800010,1,hp,2079,scale,0.33,Death Bird (Limgrave) / 1042380800
+NpcParam,49800012,1,hp,2079,scale,0.33,Death Bird (Weeping Peninsula) / 1044320340
+NpcParam,49800020,1,hp,2079,scale,0.33,Death Bird (Liurnia) / 1037420340
+NpcParam,49800033,1,hp,2079,scale,0.33,Death Bird (Altus) / 1044530800
+NpcParam,49801020,1,hp,2447,scale,0.33,Death Rite Bird / 1036450340
+NpcParam,49801040,1,hp,2447,scale,0.33,Death Rite Bird / 1049370850
+NpcParam,49801050,1,hp,2447,scale,0.33,Death Rite Bird / 1050570800
+NpcParam,49801052,1,hp,2447,scale,0.33,Death Rite Bird / 1048570800
+NpcParam,50000092,1,hp,2765,scale,0.33,Commander Gaius (Boss) / 2049480800
+NpcParam,50100098,1,hp,2957,scale,0.33,Golden Hippopotamus (Boss) / 21000850
+NpcParam,50200087,1,hp,1745,scale,0.33,Putrescent Knight (Boss) / 22000800
+NpcParam,50200187,1,hp,1745,scale,0.33,Putrescent Knight / 22000801
+NpcParam,50300094,1,hp,2540,scale,0.33,"Romina, Saint of the Bud (Boss) / 2044450800"
+NpcParam,50400190,1,hp,840,scale,0.33,Curseblade Labirith (Boss) / 41010800
+NpcParam,50500086,1,hp,416,scale,0.33,Midra - Human / 28000801
+NpcParam,50510086,1,hp,3347,scale,0.33,"Midra, Lord of Frenzied Flame (Boss) / 28000800"
+NpcParam,50700081,1,hp,1120,scale,0.33,Death Knight (Fog Rift Catacombs Boss) / 40000800
+NpcParam,50701095,1,hp,1120,scale,0.33,Death Knight (Scorpion River Catacombs Boss) / 40010800
+NpcParam,50810990,1,hp,1094,scale,0.33,Chief Bloodfiend (Boss) / 43000800
+NpcParam,51200085,1,hp,2712,scale,0.33,Bayle the Dread (Boss) / 2054390800
+NpcParam,51300099,1,hp,2963,scale,0.33,Messmer the Impaler / 21010801
+NpcParam,51301099,1,hp,2963,scale,0.33,Messmer the Impaler (Boss) / 21010800
+NpcParam,51400099,1,hp,2963,scale,0.33,Messmer: Base Serpent / 21010810
+NpcParam,52000097,1,hp,3072,scale,0.33,"Metyr, Mother of Fingers (Boss) / 25000800"
+NpcParam,52100088,1,hp,2330,scale,0.33,Divine Beast Dancing Lion (Belurat Boss) / 20000800
+NpcParam,52100094,1,hp,2330,scale,0.33,Divine Beast Dancing Lion (Rauh Boss) / 2046460800
+NpcParam,52200089,1,hp,3168,scale,0.33,Promised Consort Radahn / 20010801
+NpcParam,52201089,1,hp,3168,scale,0.33,Promised Consort Radahn (Boss) / 20010800
+NpcParam,52300096,1,hp,640,scale,0.33,Scadutree Avatar (Boss) / 2050480802
+NpcParam,52300196,1,hp,640,scale,0.33,Scadutree Avatar / 2050480812
+NpcParam,52300296,1,hp,1152,scale,0.33,Scadutree Avatar / 2050480801
+NpcParam,52300396,1,hp,1050,scale,0.33,Scadutree Avatar / 2050480800
+NpcParam,52300496,1,hp,1152,scale,0.33,Scadutree Avatar / 2050480811
+NpcParam,52300596,1,hp,1050,scale,0.33,Scadutree Avatar / 2050480810
+NpcParam,53000082,1,hp,2765,scale,0.33,"Rellana, Twin Moon Knight (Boss) / 2048440800"
+NpcParam,53120086,1,hp,2239,scale,0.33,"Jori, Elder Inquisitor (Boss) / 2052430800"
+NpcParam,53701185,1,hp,3128,scale,0.33,Ancient Dragon Senessax (Boss) / 2054390850
+NpcParam,55800084,1,hp,2704,scale,0.33,Jagged Peak Drake (Solo Boss) / 2049410800
+NpcParam,55800985,1,hp,2704,scale,0.33,Jagged Peak Drake (Duo Boss) / 2052400800
+NpcParam,57300083,1,hp,911,scale,0.33,Demi-Human Queen Marigga (Boss) / 2046400800
+NpcParam,58100980,1,hp,1056,scale,0.33,Demi-Human Swordmaster Onze (Boss) / 41000800
+NpcParam,58200095,1,hp,2585,scale,0.33,Rugalea the Great Red Bear (Boss) / 2044470800
+NpcParam,58200990,1,hp,2585,scale,0.33,Ralva the Great Red Bear (Boss) / 2049450800
+NpcParam,58400590,1,hp,855,scale,0.33,Black Knight Garrew (Boss) / 2047450800
+NpcParam,58400690,1,hp,855,scale,0.33,Black Knight Edredd (Boss) / 2049430850
+NpcParam,58600080,1,hp,3661,scale,0.33,Ghostflame Dragon (Gravesite Plain Boss) / 2045440800
+NpcParam,58600083,1,hp,3661,scale,0.33,Ghostflame Dragon (Cerulean Coast Boss) / 2048380850
+NpcParam,58600090,1,hp,3661,scale,0.33,Ghostflame Dragon (Moorth Highway Boss) / 2049430800
+NpcParam,62510093,1,hp,1745,scale,0.33,Tree Sentinel (Hinterland Boss) / 2050480860
+NpcParam,62511093,1,hp,1454,scale,0.33,Tree Sentinel - Torch (Hinterland Boss) / 2050470800
+NpcParam,62601084,1,hp,2447,scale,0.33,Death Rite Bird (Charo's Hidden Grave Boss) / 2047390800
+NpcParam,63101093,1,hp,1893,scale,0.33,Fallingstar Beast (Scaduview) - Hinterland [Boss] / 2052480800
+NpcParam,71000012,1,hp,1418,scale,0.33,Ancient Hero of Zamor (Weeping Peninsula) - Weeping Evergaol [Boss] / 1042330800
+NpcParam,71000030,1,hp,1418,scale,0.33,Ancient Hero of Zamor (Altus Plateau) - Sainted Hero's Grave [Boss] / 30080800
+NpcParam,71000950,1,hp,1418,scale,0.33,Ancient Hero of Zamor (Mountaintops of the Giants) - Giant-Conquering Hero's Grave [Boss] / 30170800
+NpcParam,523040050,1,spEffectID31,-1,set,987655,Roundtable Knight Vyke (Boss) / 1053560800
+NpcParam,523090010,1,spEffectID31,-1,set,987655,Patches (Boss) / 31000800
+NpcParam,523090210,1,spEffectID31,-1,set,987655,Patches / 31000850
+NpcParam,523240070,1,spEffectID31,-1,set,987655,"Sir Gideon Ofnir, the All-Knowing / 11050850"
+NpcParam,523250066,1,spEffectID31,-1,set,987655,Sorcerer Rogier (Fia's Champions Boss) / 12030810
+NpcParam,523290066,1,spEffectID31,-1,set,987655,Lionel the Lionhearted (Fia's Champions Boss) / 12030811
+NpcParam,523560020,1,spEffectID31,-1,set,987655,"Adan, Thief of Fire (Boss) / 1038410800"
+NpcParam,523610066,1,spEffectID31,-1,set,987655,Fia's Champion 1 / 12030800 12030812 12030813
+NpcParam,523760930,1,spEffectID31,-1,set,987655,Necromancer Garris (Boss) / 31190850
+NpcParam,523860000,1,spEffectID31,-1,set,987655,"Esgar, Priest of Blood (Boss) / 35000850"
+NpcParam,524070081,1,spEffectID31,-1,set,987655,Ancient Dragon-Man (Boss) (Dragon's Pit) / 43010800
+NpcParam,524140189,1,spEffectID31,-1,set,987655,Hornsent (Boss) (Enir-Ilim) / 20010722
+NpcParam,524150189,1,spEffectID31,-1,set,987655,Moore (Boss) (Enir-Ilim) / 20010723
+NpcParam,524170189,1,spEffectID31,-1,set,987655,Redmane Freyja (Boss) (Enir-Ilim) / 20010721
+NpcParam,524180189,1,spEffectID31,-1,set,987655,Needle Knight Leda (Boss) (Enir-Ilim) / 20010720
+NpcParam,524200190,1,spEffectID31,-1,set,987655,"Count Ymir, Mother of Fingers (Boss) / 2051450720"
+NpcParam,524210095,1,spEffectID31,-1,set,987655,(Tarnished) Red Bear (Boss) (Gravesite Plain - Northern Nameless Mausoleum) / 2046450800
+NpcParam,524220083,1,spEffectID31,-1,set,987655,Dancer of Ranah (Boss) (Cerulean Coast - Southern Nameless Mausoleum) / 2046380800
+NpcParam,524230091,1,spEffectID31,-1,set,987655,Rakshasa (Boss) (Scadu Altus - Western Nameless Mausoleum) / 2051440800
+NpcParam,524240080,1,spEffectID31,-1,set,987655,Knight of the Solitary Gaol (Boss) (Gravesite Plain - Western Nameless Mausoleum) / 2046410800
+NpcParam,524250189,1,spEffectID31,-1,set,987655,Dryleaf Dane (Boss) (Enir-Ilim) / 20010724
+NpcParam,524250190,1,spEffectID31,-1,set,987655,Dryleaf Dane (Miniboss) (Scadu Altus - Moorth Ruins) / 2049440710
+NpcParam,524270084,1,spEffectID31,-1,set,987655,Lamenter (Boss) (Lamenter's Gaol) / 41020800
+NpcParam,526100052,1,spEffectID31,-1,set,987655,Stray Mimic Tear / 30200800
+NpcParam,526100965,1,spEffectID31,-1,set,987655,Mimic Tear / 12020850

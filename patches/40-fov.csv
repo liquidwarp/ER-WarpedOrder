@@ -1,0 +1,2 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+LockCamParam,0,1,camFovY,48,set,58,Standard camera vertical FoV

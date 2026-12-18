@@ -1,0 +1,158 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+AtkParam_Pc,300105,1,atkSuperArmorCorrection,600,scale,1.1,Default - Greatsword
+AtkParam_Pc,300115,1,atkSuperArmorCorrection,600,scale,1.1,Default - Greatsword
+AtkParam_Pc,300305,1,atkSuperArmorCorrection,660,scale,1.1,Default - Greatsword
+AtkParam_Pc,300315,1,atkSuperArmorCorrection,660,scale,1.1,Default - Greatsword
+AtkParam_Pc,301105,1,atkSuperArmorCorrection,600,scale,1.1,Dark Moon Greatsword -
+AtkParam_Pc,301115,1,atkSuperArmorCorrection,600,scale,1.1,Dark Moon Greatsword -
+AtkParam_Pc,301305,1,atkSuperArmorCorrection,660,scale,1.1,Dark Moon Greatsword -
+AtkParam_Pc,301315,1,atkSuperArmorCorrection,660,scale,1.1,Dark Moon Greatsword -
+AtkParam_Pc,302105,1,atkSuperArmorCorrection,300,scale,1.1,Death's Poker -
+AtkParam_Pc,302115,1,atkSuperArmorCorrection,300,scale,1.1,Death's Poker -
+AtkParam_Pc,302305,1,atkSuperArmorCorrection,350,scale,1.1,Death's Poker -
+AtkParam_Pc,302315,1,atkSuperArmorCorrection,350,scale,1.1,Death's Poker -
+AtkParam_Pc,303105,1,atkSuperArmorCorrection,600,scale,1.1,Alabaster Lord's Sword -
+AtkParam_Pc,303115,1,atkSuperArmorCorrection,800,scale,1.1,Alabaster Lord's Sword -
+AtkParam_Pc,303305,1,atkSuperArmorCorrection,600,scale,1.1,Alabaster Lord's Sword -
+AtkParam_Pc,303315,1,atkSuperArmorCorrection,800,scale,1.1,Alabaster Lord's Sword -
+AtkParam_Pc,305105,1,atkSuperArmorCorrection,600,scale,1.1,Flamberge -
+AtkParam_Pc,305115,1,atkSuperArmorCorrection,600,scale,1.1,Flamberge -
+AtkParam_Pc,318105,1,atkSuperArmorCorrection,600,scale,1.1,Claymore -
+AtkParam_Pc,318115,1,atkSuperArmorCorrection,600,scale,1.1,Claymore -
+AtkParam_Pc,318305,1,atkSuperArmorCorrection,660,scale,1.1,Claymore -
+AtkParam_Pc,318315,1,atkSuperArmorCorrection,660,scale,1.1,Claymore -
+AtkParam_Pc,321105,1,atkSuperArmorCorrection,500,scale,1.1,Lizard Greatsword -
+AtkParam_Pc,321115,1,atkSuperArmorCorrection,500,scale,1.1,Lizard Greatsword -
+AtkParam_Pc,321305,1,atkSuperArmorCorrection,560,scale,1.1,Lizard Greatsword -
+AtkParam_Pc,321315,1,atkSuperArmorCorrection,560,scale,1.1,Lizard Greatsword -
+AtkParam_Pc,330105,1,atkSuperArmorCorrection,600,scale,1.1,AtkParam_Pc 330105
+AtkParam_Pc,330115,1,atkSuperArmorCorrection,600,scale,1.1,AtkParam_Pc 330115
+AtkParam_Pc,330305,1,atkSuperArmorCorrection,660,scale,1.1,AtkParam_Pc 330305
+AtkParam_Pc,330315,1,atkSuperArmorCorrection,660,scale,1.1,AtkParam_Pc 330315
+AtkParam_Pc,400105,1,atkSuperArmorCorrection,600,scale,1.1,Default - Colossal Sword
+AtkParam_Pc,400115,1,atkSuperArmorCorrection,600,scale,1.1,Default - Colossal Sword
+AtkParam_Pc,400305,1,atkSuperArmorCorrection,660,scale,1.1,Default - Colossal Sword
+AtkParam_Pc,400315,1,atkSuperArmorCorrection,660,scale,1.1,Default - Colossal Sword
+AtkParam_Pc,401105,1,atkSuperArmorCorrection,600,scale,1.1,Greatsword -
+AtkParam_Pc,401115,1,atkSuperArmorCorrection,600,scale,1.1,Greatsword -
+AtkParam_Pc,401305,1,atkSuperArmorCorrection,660,scale,1.1,Greatsword -
+AtkParam_Pc,401315,1,atkSuperArmorCorrection,660,scale,1.1,Greatsword -
+AtkParam_Pc,402105,1,atkSuperArmorCorrection,600,scale,1.1,Zweihander - Troll Knight's Sword
+AtkParam_Pc,402305,1,atkSuperArmorCorrection,660,scale,1.1,Zweihander - Troll Knight's Sword
+AtkParam_Pc,403105,1,atkSuperArmorCorrection,500,scale,1.1,Ruins Greatsword
+AtkParam_Pc,403115,1,atkSuperArmorCorrection,500,scale,1.1,Ruins Greatsword
+AtkParam_Pc,403305,1,atkSuperArmorCorrection,560,scale,1.1,Ruins Greatsword
+AtkParam_Pc,403315,1,atkSuperArmorCorrection,560,scale,1.1,Ruins Greatsword
+AtkParam_Pc,600105,1,atkSuperArmorCorrection,600,scale,1.1,Default - Heavy Thrusting Sword
+AtkParam_Pc,600115,1,atkSuperArmorCorrection,600,scale,1.1,Default - Heavy Thrusting Sword
+AtkParam_Pc,600305,1,atkSuperArmorCorrection,660,scale,1.1,Default - Heavy Thrusting Sword
+AtkParam_Pc,600315,1,atkSuperArmorCorrection,660,scale,1.1,Default - Heavy Thrusting Sword
+AtkParam_Pc,601105,1,atkSuperArmorCorrection,600,scale,1.1,Great Epee -
+AtkParam_Pc,601115,1,atkSuperArmorCorrection,600,scale,1.1,Great Epee -
+AtkParam_Pc,601305,1,atkSuperArmorCorrection,660,scale,1.1,Great Epee -
+AtkParam_Pc,601315,1,atkSuperArmorCorrection,660,scale,1.1,Great Epee -
+AtkParam_Pc,602105,1,atkSuperArmorCorrection,200,scale,1.1,Godskin Stitcher
+AtkParam_Pc,602115,1,atkSuperArmorCorrection,200,scale,1.1,Godskin Stitcher
+AtkParam_Pc,602305,1,atkSuperArmorCorrection,220,scale,1.1,Godskin Stitcher
+AtkParam_Pc,602315,1,atkSuperArmorCorrection,220,scale,1.1,Godskin Stitcher
+AtkParam_Pc,610105,1,atkSuperArmorCorrection,600,scale,1.1,Sword Lance -
+AtkParam_Pc,610115,1,atkSuperArmorCorrection,600,scale,1.1,Sword Lance -
+AtkParam_Pc,610305,1,atkSuperArmorCorrection,660,scale,1.1,Sword Lance -
+AtkParam_Pc,610315,1,atkSuperArmorCorrection,660,scale,1.1,Sword Lance -
+AtkParam_Pc,800105,1,atkSuperArmorCorrection,600,scale,1.1,Default - Curved Greatsword
+AtkParam_Pc,800115,1,atkSuperArmorCorrection,200,scale,1.1,Default - Curved Greatsword
+AtkParam_Pc,800305,1,atkSuperArmorCorrection,660,scale,1.1,Default - Curved Greatsword
+AtkParam_Pc,800315,1,atkSuperArmorCorrection,220,scale,1.1,Default - Curved Greatsword
+AtkParam_Pc,802305,1,atkSuperArmorCorrection,660,scale,1.1,Magma Wyrm's Scalesword
+AtkParam_Pc,802315,1,atkSuperArmorCorrection,660,scale,1.1,Magma Wyrm's Scalesword
+AtkParam_Pc,1200105,1,atkSuperArmorCorrection,560,scale,1.1,Default - Warhammer
+AtkParam_Pc,1200115,1,atkSuperArmorCorrection,560,scale,1.1,Default - Warhammer
+AtkParam_Pc,1200305,1,atkSuperArmorCorrection,610,scale,1.1,Default - Warhammer
+AtkParam_Pc,1200315,1,atkSuperArmorCorrection,610,scale,1.1,Default - Warhammer
+AtkParam_Pc,1201105,1,atkSuperArmorCorrection,560,scale,1.1,Beastclaw Greathammer
+AtkParam_Pc,1201115,1,atkSuperArmorCorrection,560,scale,1.1,Beastclaw Greathammer
+AtkParam_Pc,1201305,1,atkSuperArmorCorrection,610,scale,1.1,Beastclaw Greathammer
+AtkParam_Pc,1201315,1,atkSuperArmorCorrection,610,scale,1.1,Beastclaw Greathammer
+AtkParam_Pc,1203105,1,atkSuperArmorCorrection,560,scale,1.1,Pickaxe -
+AtkParam_Pc,1203115,1,atkSuperArmorCorrection,560,scale,1.1,Pickaxe -
+AtkParam_Pc,1203305,1,atkSuperArmorCorrection,610,scale,1.1,Pickaxe -
+AtkParam_Pc,1203315,1,atkSuperArmorCorrection,610,scale,1.1,Pickaxe -
+AtkParam_Pc,1500105,1,atkSuperArmorCorrection,600,scale,1.1,Default - Greataxe
+AtkParam_Pc,1500115,1,atkSuperArmorCorrection,600,scale,1.1,Default - Greataxe
+AtkParam_Pc,1500305,1,atkSuperArmorCorrection,660,scale,1.1,Default - Greataxe
+AtkParam_Pc,1500315,1,atkSuperArmorCorrection,660,scale,1.1,Default - Greataxe
+AtkParam_Pc,1501305,1,atkSuperArmorCorrection,660,scale,1.1,Butchering Knife -
+AtkParam_Pc,1501315,1,atkSuperArmorCorrection,660,scale,1.1,Butchering Knife -
+AtkParam_Pc,1503105,1,atkSuperArmorCorrection,600,scale,1.1,Axe of Godrick
+AtkParam_Pc,1503115,1,atkSuperArmorCorrection,600,scale,1.1,Axe of Godrick
+AtkParam_Pc,1503305,1,atkSuperArmorCorrection,660,scale,1.1,Axe of Godrick
+AtkParam_Pc,1503315,1,atkSuperArmorCorrection,660,scale,1.1,Axe of Godrick
+AtkParam_Pc,1504105,1,atkSuperArmorCorrection,600,scale,1.1,AtkParam_Pc 1504105
+AtkParam_Pc,1504115,1,atkSuperArmorCorrection,600,scale,1.1,AtkParam_Pc 1504115
+AtkParam_Pc,1504305,1,atkSuperArmorCorrection,660,scale,1.1,AtkParam_Pc 1504305
+AtkParam_Pc,1504315,1,atkSuperArmorCorrection,660,scale,1.1,AtkParam_Pc 1504315
+AtkParam_Pc,1505105,1,atkSuperArmorCorrection,600,scale,1.1,Bonny Butchering Knife -
+AtkParam_Pc,1505115,1,atkSuperArmorCorrection,600,scale,1.1,Bonny Butchering Knife -
+AtkParam_Pc,1505305,1,atkSuperArmorCorrection,660,scale,1.1,Bonny Butchering Knife -
+AtkParam_Pc,1505315,1,atkSuperArmorCorrection,660,scale,1.1,Bonny Butchering Knife -
+AtkParam_Pc,1700105,1,atkSuperArmorCorrection,600,scale,1.1,Default - Great Spear
+AtkParam_Pc,1700115,1,atkSuperArmorCorrection,600,scale,1.1,Default - Great Spear
+AtkParam_Pc,1700305,1,atkSuperArmorCorrection,660,scale,1.1,Default - Great Spear
+AtkParam_Pc,1700315,1,atkSuperArmorCorrection,660,scale,1.1,Default - Great Spear
+AtkParam_Pc,1702105,1,atkSuperArmorCorrection,600,scale,1.1,Siluria's Tree / Barbed Staff-Spear -
+AtkParam_Pc,1702115,1,atkSuperArmorCorrection,600,scale,1.1,Siluria's Tree / Barbed Staff-Spear -
+AtkParam_Pc,1702305,1,atkSuperArmorCorrection,660,scale,1.1,Siluria's Tree / Barbed Staff-Spear -
+AtkParam_Pc,1702315,1,atkSuperArmorCorrection,660,scale,1.1,Siluria's Tree / Barbed Staff-Spear -
+AtkParam_Pc,1703105,1,atkSuperArmorCorrection,600,scale,1.1,Serpent-Hunter -
+AtkParam_Pc,1703115,1,atkSuperArmorCorrection,600,scale,1.1,Serpent-Hunter -
+AtkParam_Pc,1703305,1,atkSuperArmorCorrection,660,scale,1.1,Serpent-Hunter -
+AtkParam_Pc,1703315,1,atkSuperArmorCorrection,660,scale,1.1,Serpent-Hunter -
+AtkParam_Pc,1707105,1,atkSuperArmorCorrection,200,scale,1.1,Messmer Soldier's Spear / Treespear -
+AtkParam_Pc,1707115,1,atkSuperArmorCorrection,200,scale,1.1,Messmer Soldier's Spear / Treespear -
+AtkParam_Pc,1707305,1,atkSuperArmorCorrection,225,scale,1.1,Messmer Soldier's Spear / Treespear -
+AtkParam_Pc,1707315,1,atkSuperArmorCorrection,225,scale,1.1,Messmer Soldier's Spear / Treespear -
+AtkParam_Pc,1708105,1,atkSuperArmorCorrection,600,scale,1.1,Lance -
+AtkParam_Pc,1708115,1,atkSuperArmorCorrection,600,scale,1.1,Lance -
+AtkParam_Pc,1708305,1,atkSuperArmorCorrection,660,scale,1.1,Lance -
+AtkParam_Pc,1708315,1,atkSuperArmorCorrection,660,scale,1.1,Lance -
+AtkParam_Pc,2300105,1,atkSuperArmorCorrection,600,scale,1.1,Default - Colossal Weapon
+AtkParam_Pc,2300115,1,atkSuperArmorCorrection,600,scale,1.1,Default - Colossal Weapon
+AtkParam_Pc,2300305,1,atkSuperArmorCorrection,600,scale,1.1,Default - Colossal Weapon
+AtkParam_Pc,2300315,1,atkSuperArmorCorrection,600,scale,1.1,Default - Colossal Weapon
+AtkParam_Pc,2311105,1,atkSuperArmorCorrection,560,scale,1.1,Watchdog's Staff - Attack
+AtkParam_Pc,2311115,1,atkSuperArmorCorrection,560,scale,1.1,Watchdog's Staff - Attack
+AtkParam_Pc,2311305,1,atkSuperArmorCorrection,600,scale,1.1,Watchdog's Staff - Attack
+AtkParam_Pc,2311315,1,atkSuperArmorCorrection,600,scale,1.1,Watchdog's Staff - Attack
+AtkParam_Pc,2302105,1,atkSuperArmorCorrection,560,scale,1.1,Great Club / Shadow Sunflower Blossom -
+AtkParam_Pc,2302115,1,atkSuperArmorCorrection,560,scale,1.1,Great Club / Shadow Sunflower Blossom -
+AtkParam_Pc,2302305,1,atkSuperArmorCorrection,610,scale,1.1,Great Club / Shadow Sunflower Blossom -
+AtkParam_Pc,2302315,1,atkSuperArmorCorrection,610,scale,1.1,Great Club / Shadow Sunflower Blossom -
+AtkParam_Pc,2303105,1,atkSuperArmorCorrection,560,scale,1.1,Prelate's Inferno Crozier -
+AtkParam_Pc,2303115,1,atkSuperArmorCorrection,560,scale,1.1,Prelate's Inferno Crozier -
+AtkParam_Pc,2303305,1,atkSuperArmorCorrection,610,scale,1.1,Prelate's Inferno Crozier -
+AtkParam_Pc,2303315,1,atkSuperArmorCorrection,610,scale,1.1,Prelate's Inferno Crozier -
+AtkParam_Pc,2304105,1,atkSuperArmorCorrection,560,scale,1.1,Giant-Crusher -
+AtkParam_Pc,2304115,1,atkSuperArmorCorrection,560,scale,1.1,Giant-Crusher -
+AtkParam_Pc,2304305,1,atkSuperArmorCorrection,610,scale,1.1,Giant-Crusher -
+AtkParam_Pc,2304315,1,atkSuperArmorCorrection,610,scale,1.1,Giant-Crusher -
+AtkParam_Pc,2305305,1,atkSuperArmorCorrection,600,scale,1.1,Ghiza's Wheel -
+AtkParam_Pc,2306105,1,atkSuperArmorCorrection,600,scale,1.1,Golem's Halberd -
+AtkParam_Pc,2306115,1,atkSuperArmorCorrection,600,scale,1.1,Golem's Halberd -
+AtkParam_Pc,2306305,1,atkSuperArmorCorrection,660,scale,1.1,Golem's Halberd -
+AtkParam_Pc,2306315,1,atkSuperArmorCorrection,660,scale,1.1,Golem's Halberd -
+AtkParam_Pc,2312105,1,atkSuperArmorCorrection,600,scale,1.1,Duelist Greataxe / Rotten Greataxe -
+AtkParam_Pc,2312115,1,atkSuperArmorCorrection,600,scale,1.1,Duelist Greataxe / Rotten Greataxe -
+AtkParam_Pc,2312305,1,atkSuperArmorCorrection,600,scale,1.1,Duelist Greataxe / Rotten Greataxe -
+AtkParam_Pc,2312315,1,atkSuperArmorCorrection,600,scale,1.1,Duelist Greataxe / Rotten Greataxe -
+AtkParam_Pc,2320105,1,atkSuperArmorCorrection,460,scale,1.1,Bloodfiend's Arm -
+AtkParam_Pc,2320115,1,atkSuperArmorCorrection,560,scale,1.1,Bloodfiend's Arm -
+AtkParam_Pc,2320305,1,atkSuperArmorCorrection,610,scale,1.1,Bloodfiend's Arm -
+AtkParam_Pc,2320315,1,atkSuperArmorCorrection,610,scale,1.1,Bloodfiend's Arm -
+AtkParam_Pc,6600105,1,atkSuperArmorCorrection,600,scale,1.1,Great Katana - Default
+AtkParam_Pc,6600115,1,atkSuperArmorCorrection,600,scale,1.1,Great Katana - Default
+AtkParam_Pc,6600305,1,atkSuperArmorCorrection,660,scale,1.1,Great Katana - Default
+AtkParam_Pc,6600315,1,atkSuperArmorCorrection,660,scale,1.1,Great Katana - Default
+AtkParam_Pc,6601105,1,atkSuperArmorCorrection,600,scale,1.1,Rakshasa's Great Katana -
+AtkParam_Pc,6601115,1,atkSuperArmorCorrection,600,scale,1.1,Rakshasa's Great Katana -
+AtkParam_Pc,6601305,1,atkSuperArmorCorrection,660,scale,1.1,Rakshasa's Great Katana -
+AtkParam_Pc,6601315,1,atkSuperArmorCorrection,660,scale,1.1,Rakshasa's Great Katana -

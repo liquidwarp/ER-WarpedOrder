@@ -1,0 +1,500 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+BehaviorParam_PC,100300000,1,stamina,15,scale,0.9,Default - Greatsword
+BehaviorParam_PC,100300010,1,stamina,15,scale,0.9,Default - Greatsword
+BehaviorParam_PC,100300020,1,stamina,15,scale,0.9,Default - Greatsword
+BehaviorParam_PC,100300030,1,stamina,15,scale,0.9,Default - Greatsword
+BehaviorParam_PC,100300100,1,stamina,25,scale,0.9,Default - Greatsword
+BehaviorParam_PC,100300105,1,stamina,35,scale,0.9,Default - Greatsword
+BehaviorParam_PC,100300110,1,stamina,25,scale,0.9,Default - Greatsword
+BehaviorParam_PC,100300115,1,stamina,35,scale,0.9,Default - Greatsword
+BehaviorParam_PC,100300200,1,stamina,18,scale,0.9,Default - Greatsword
+BehaviorParam_PC,100300210,1,stamina,18,scale,0.9,Default - Greatsword
+BehaviorParam_PC,100300220,1,stamina,18,scale,0.9,Default - Greatsword
+BehaviorParam_PC,100300230,1,stamina,18,scale,0.9,Default - Greatsword
+BehaviorParam_PC,100300300,1,stamina,30,scale,0.9,Default - Greatsword
+BehaviorParam_PC,100300305,1,stamina,40,scale,0.9,Default - Greatsword
+BehaviorParam_PC,100300310,1,stamina,30,scale,0.9,Default - Greatsword
+BehaviorParam_PC,100300315,1,stamina,40,scale,0.9,Default - Greatsword
+BehaviorParam_PC,100301100,1,stamina,25,scale,0.9,Dark Moon Greatsword -
+BehaviorParam_PC,100301105,1,stamina,35,scale,0.9,Dark Moon Greatsword -
+BehaviorParam_PC,100301110,1,stamina,25,scale,0.9,Dark Moon Greatsword -
+BehaviorParam_PC,100301115,1,stamina,35,scale,0.9,Dark Moon Greatsword -
+BehaviorParam_PC,100301300,1,stamina,30,scale,0.9,Dark Moon Greatsword -
+BehaviorParam_PC,100301305,1,stamina,40,scale,0.9,Dark Moon Greatsword -
+BehaviorParam_PC,100301310,1,stamina,30,scale,0.9,Dark Moon Greatsword -
+BehaviorParam_PC,100301315,1,stamina,40,scale,0.9,Dark Moon Greatsword -
+BehaviorParam_PC,100302100,1,stamina,25,scale,0.9,Sword of Milos -
+BehaviorParam_PC,100302105,1,stamina,40,scale,0.9,Sword of Milos -
+BehaviorParam_PC,100302110,1,stamina,25,scale,0.9,Sword of Milos -
+BehaviorParam_PC,100302115,1,stamina,35,scale,0.9,Sword of Milos -
+BehaviorParam_PC,100302300,1,stamina,30,scale,0.9,Sword of Milos -
+BehaviorParam_PC,100302305,1,stamina,45,scale,0.9,Sword of Milos -
+BehaviorParam_PC,100302310,1,stamina,30,scale,0.9,Sword of Milos -
+BehaviorParam_PC,100302315,1,stamina,40,scale,0.9,Sword of Milos -
+BehaviorParam_PC,100303100,1,stamina,10,scale,0.9,Alabaster Lord's Sword -
+BehaviorParam_PC,100303105,1,stamina,20,scale,0.9,Alabaster Lord's Sword -
+BehaviorParam_PC,100303110,1,stamina,10,scale,0.9,Alabaster Lord's Sword -
+BehaviorParam_PC,100303115,1,stamina,20,scale,0.9,Alabaster Lord's Sword -
+BehaviorParam_PC,100303300,1,stamina,10,scale,0.9,Alabaster Lord's Sword -
+BehaviorParam_PC,100303305,1,stamina,20,scale,0.9,Alabaster Lord's Sword -
+BehaviorParam_PC,100303310,1,stamina,10,scale,0.9,Alabaster Lord's Sword -
+BehaviorParam_PC,100303315,1,stamina,20,scale,0.9,Alabaster Lord's Sword -
+BehaviorParam_PC,100305100,1,stamina,25,scale,0.9,Flamberge -
+BehaviorParam_PC,100305105,1,stamina,35,scale,0.9,Flamberge -
+BehaviorParam_PC,100305110,1,stamina,25,scale,0.9,Flamberge -
+BehaviorParam_PC,100305115,1,stamina,35,scale,0.9,Flamberge -
+BehaviorParam_PC,100307200,1,stamina,16,scale,0.9,Inseparable Sword / Knight's Greatsword / Banished Knight's Greatsword -
+BehaviorParam_PC,100307210,1,stamina,16,scale,0.9,Inseparable Sword / Knight's Greatsword / Banished Knight's Greatsword -
+BehaviorParam_PC,100307220,1,stamina,16,scale,0.9,Inseparable Sword / Knight's Greatsword / Banished Knight's Greatsword -
+BehaviorParam_PC,100307230,1,stamina,16,scale,0.9,Inseparable Sword / Knight's Greatsword / Banished Knight's Greatsword -
+BehaviorParam_PC,100308100,1,stamina,25,scale,0.9,Inseparable Sword - Knight's Greatsword - Banished Knight's Greatsword
+BehaviorParam_PC,100308105,1,stamina,40,scale,0.9,Inseparable Sword - Knight's Greatsword - Banished Knight's Greatsword
+BehaviorParam_PC,100308110,1,stamina,25,scale,0.9,Inseparable Sword - Knight's Greatsword - Banished Knight's Greatsword
+BehaviorParam_PC,100308115,1,stamina,35,scale,0.9,Inseparable Sword - Knight's Greatsword - Banished Knight's Greatsword
+BehaviorParam_PC,100308300,1,stamina,30,scale,0.9,Inseparable Sword - Knight's Greatsword - Banished Knight's Greatsword
+BehaviorParam_PC,100308305,1,stamina,45,scale,0.9,Inseparable Sword - Knight's Greatsword - Banished Knight's Greatsword
+BehaviorParam_PC,100308310,1,stamina,30,scale,0.9,Inseparable Sword - Knight's Greatsword - Banished Knight's Greatsword
+BehaviorParam_PC,100308315,1,stamina,40,scale,0.9,Inseparable Sword - Knight's Greatsword - Banished Knight's Greatsword
+BehaviorParam_PC,100309100,1,stamina,25,scale,0.9,Death's Poker -
+BehaviorParam_PC,100309105,1,stamina,40,scale,0.9,Death's Poker -
+BehaviorParam_PC,100309110,1,stamina,25,scale,0.9,Death's Poker -
+BehaviorParam_PC,100309115,1,stamina,35,scale,0.9,Death's Poker -
+BehaviorParam_PC,100309300,1,stamina,30,scale,0.9,Death's Poker -
+BehaviorParam_PC,100309305,1,stamina,45,scale,0.9,Death's Poker -
+BehaviorParam_PC,100309310,1,stamina,30,scale,0.9,Death's Poker -
+BehaviorParam_PC,100309315,1,stamina,40,scale,0.9,Death's Poker -
+BehaviorParam_PC,100318100,1,stamina,25,scale,0.9,Claymore -
+BehaviorParam_PC,100318105,1,stamina,35,scale,0.9,Claymore -
+BehaviorParam_PC,100318110,1,stamina,25,scale,0.9,Claymore -
+BehaviorParam_PC,100318115,1,stamina,35,scale,0.9,Claymore -
+BehaviorParam_PC,100318300,1,stamina,30,scale,0.9,Claymore -
+BehaviorParam_PC,100318305,1,stamina,40,scale,0.9,Claymore -
+BehaviorParam_PC,100318310,1,stamina,30,scale,0.9,Claymore -
+BehaviorParam_PC,100318315,1,stamina,40,scale,0.9,Claymore -
+BehaviorParam_PC,100321000,1,stamina,15,scale,0.9,BehaviorParam_PC 100321000
+BehaviorParam_PC,100321010,1,stamina,15,scale,0.9,BehaviorParam_PC 100321010
+BehaviorParam_PC,100321020,1,stamina,15,scale,0.9,BehaviorParam_PC 100321020
+BehaviorParam_PC,100321030,1,stamina,15,scale,0.9,BehaviorParam_PC 100321030
+BehaviorParam_PC,100321100,1,stamina,25,scale,0.9,Lizard Greatsword -
+BehaviorParam_PC,100321105,1,stamina,35,scale,0.9,Lizard Greatsword -
+BehaviorParam_PC,100321110,1,stamina,25,scale,0.9,Lizard Greatsword -
+BehaviorParam_PC,100321115,1,stamina,35,scale,0.9,Lizard Greatsword -
+BehaviorParam_PC,100321200,1,stamina,18,scale,0.9,BehaviorParam_PC 100321200
+BehaviorParam_PC,100321210,1,stamina,18,scale,0.9,BehaviorParam_PC 100321210
+BehaviorParam_PC,100321220,1,stamina,18,scale,0.9,BehaviorParam_PC 100321220
+BehaviorParam_PC,100321230,1,stamina,18,scale,0.9,BehaviorParam_PC 100321230
+BehaviorParam_PC,100321300,1,stamina,30,scale,0.9,Lizard Greatsword -
+BehaviorParam_PC,100321305,1,stamina,40,scale,0.9,Lizard Greatsword -
+BehaviorParam_PC,100321310,1,stamina,30,scale,0.9,Lizard Greatsword -
+BehaviorParam_PC,100321315,1,stamina,40,scale,0.9,Lizard Greatsword -
+BehaviorParam_PC,100330100,1,stamina,25,scale,0.9,BehaviorParam_PC 100330100
+BehaviorParam_PC,100330105,1,stamina,35,scale,0.9,BehaviorParam_PC 100330105
+BehaviorParam_PC,100330110,1,stamina,25,scale,0.9,BehaviorParam_PC 100330110
+BehaviorParam_PC,100330115,1,stamina,35,scale,0.9,BehaviorParam_PC 100330115
+BehaviorParam_PC,100330200,1,stamina,16,scale,0.9,BehaviorParam_PC 100330200
+BehaviorParam_PC,100330210,1,stamina,16,scale,0.9,BehaviorParam_PC 100330210
+BehaviorParam_PC,100330220,1,stamina,16,scale,0.9,BehaviorParam_PC 100330220
+BehaviorParam_PC,100330230,1,stamina,16,scale,0.9,BehaviorParam_PC 100330230
+BehaviorParam_PC,100330300,1,stamina,30,scale,0.9,BehaviorParam_PC 100330300
+BehaviorParam_PC,100330305,1,stamina,40,scale,0.9,BehaviorParam_PC 100330305
+BehaviorParam_PC,100330310,1,stamina,30,scale,0.9,BehaviorParam_PC 100330310
+BehaviorParam_PC,100330315,1,stamina,40,scale,0.9,BehaviorParam_PC 100330315
+BehaviorParam_PC,100400000,1,stamina,20,scale,0.9,Default - Colossal Sword
+BehaviorParam_PC,100400010,1,stamina,20,scale,0.9,Default - Colossal Sword
+BehaviorParam_PC,100400020,1,stamina,20,scale,0.9,Default - Colossal Sword
+BehaviorParam_PC,100400100,1,stamina,30,scale,0.9,Default - Colossal Sword
+BehaviorParam_PC,100400105,1,stamina,40,scale,0.9,Default - Colossal Sword
+BehaviorParam_PC,100400110,1,stamina,30,scale,0.9,Default - Colossal Sword
+BehaviorParam_PC,100400115,1,stamina,40,scale,0.9,Default - Colossal Sword
+BehaviorParam_PC,100400200,1,stamina,24,scale,0.9,Default - Colossal Sword
+BehaviorParam_PC,100400210,1,stamina,24,scale,0.9,Default - Colossal Sword
+BehaviorParam_PC,100400220,1,stamina,24,scale,0.9,Default - Colossal Sword
+BehaviorParam_PC,100400300,1,stamina,36,scale,0.9,Default - Colossal Sword
+BehaviorParam_PC,100400305,1,stamina,48,scale,0.9,Default - Colossal Sword
+BehaviorParam_PC,100400310,1,stamina,36,scale,0.9,Default - Colossal Sword
+BehaviorParam_PC,100400315,1,stamina,48,scale,0.9,Default - Colossal Sword
+BehaviorParam_PC,100401100,1,stamina,30,scale,0.9,Greatsword -
+BehaviorParam_PC,100401105,1,stamina,40,scale,0.9,Greatsword -
+BehaviorParam_PC,100401110,1,stamina,30,scale,0.9,Greatsword -
+BehaviorParam_PC,100401115,1,stamina,40,scale,0.9,Greatsword -
+BehaviorParam_PC,100401300,1,stamina,36,scale,0.9,Greatsword -
+BehaviorParam_PC,100401305,1,stamina,48,scale,0.9,Greatsword -
+BehaviorParam_PC,100401310,1,stamina,36,scale,0.9,Greatsword -
+BehaviorParam_PC,100401315,1,stamina,48,scale,0.9,Greatsword -
+BehaviorParam_PC,100402100,1,stamina,30,scale,0.9,Zweihander / Troll Knight's Sword / Moonrithyll's Knight Sword / Ancient Meteoric Ore Greatsword -
+BehaviorParam_PC,100402105,1,stamina,40,scale,0.9,Zweihander / Troll Knight's Sword / Moonrithyll's Knight Sword / Ancient Meteoric Ore Greatsword -
+BehaviorParam_PC,100402300,1,stamina,36,scale,0.9,Zweihander / Troll Knight's Sword / Moonrithyll's Knight Sword / Ancient Meteoric Ore Greatsword -
+BehaviorParam_PC,100402305,1,stamina,48,scale,0.9,Zweihander / Troll Knight's Sword / Moonrithyll's Knight Sword / Ancient Meteoric Ore Greatsword -
+BehaviorParam_PC,100403100,1,stamina,30,scale,0.9,Ruins Greatsword
+BehaviorParam_PC,100403105,1,stamina,40,scale,0.9,Ruins Greatsword
+BehaviorParam_PC,100403110,1,stamina,30,scale,0.9,Ruins Greatsword
+BehaviorParam_PC,100403115,1,stamina,40,scale,0.9,Ruins Greatsword
+BehaviorParam_PC,100403300,1,stamina,36,scale,0.9,Ruins Greatsword
+BehaviorParam_PC,100403305,1,stamina,48,scale,0.9,Ruins Greatsword
+BehaviorParam_PC,100403310,1,stamina,36,scale,0.9,Ruins Greatsword
+BehaviorParam_PC,100403315,1,stamina,48,scale,0.9,Ruins Greatsword
+BehaviorParam_PC,100404000,1,stamina,15,scale,0.9,Godslayer's Greatsword
+BehaviorParam_PC,100404010,1,stamina,15,scale,0.9,Godslayer's Greatsword
+BehaviorParam_PC,100404020,1,stamina,15,scale,0.9,Godslayer's Greatsword
+BehaviorParam_PC,100404200,1,stamina,18,scale,0.9,Godslayer's Greatsword
+BehaviorParam_PC,100404210,1,stamina,18,scale,0.9,Godslayer's Greatsword
+BehaviorParam_PC,100404220,1,stamina,18,scale,0.9,Godslayer's Greatsword
+BehaviorParam_PC,100410200,1,stamina,15,scale,0.9,BehaviorParam_PC 100410200
+BehaviorParam_PC,100410210,1,stamina,15,scale,0.9,BehaviorParam_PC 100410210
+BehaviorParam_PC,100410300,1,stamina,15,scale,0.9,BehaviorParam_PC 100410300
+BehaviorParam_PC,100410310,1,stamina,18,scale,0.9,BehaviorParam_PC 100410310
+BehaviorParam_PC,100420000,1,stamina,15,scale,0.9,BehaviorParam_PC 100420000
+BehaviorParam_PC,100420010,1,stamina,15,scale,0.9,BehaviorParam_PC 100420010
+BehaviorParam_PC,100420020,1,stamina,15,scale,0.9,BehaviorParam_PC 100420020
+BehaviorParam_PC,100420100,1,stamina,30,scale,0.9,BehaviorParam_PC 100420100
+BehaviorParam_PC,100420105,1,stamina,40,scale,0.9,BehaviorParam_PC 100420105
+BehaviorParam_PC,100420200,1,stamina,18,scale,0.9,BehaviorParam_PC 100420200
+BehaviorParam_PC,100420210,1,stamina,18,scale,0.9,BehaviorParam_PC 100420210
+BehaviorParam_PC,100420220,1,stamina,18,scale,0.9,BehaviorParam_PC 100420220
+BehaviorParam_PC,100420300,1,stamina,36,scale,0.9,BehaviorParam_PC 100420300
+BehaviorParam_PC,100420305,1,stamina,48,scale,0.9,BehaviorParam_PC 100420305
+BehaviorParam_PC,100600000,1,stamina,14,scale,0.9,Default - Heavy Thrusting Sword
+BehaviorParam_PC,100600010,1,stamina,14,scale,0.9,Default - Heavy Thrusting Sword
+BehaviorParam_PC,100600020,1,stamina,14,scale,0.9,Default - Heavy Thrusting Sword
+BehaviorParam_PC,100600030,1,stamina,14,scale,0.9,Default - Heavy Thrusting Sword
+BehaviorParam_PC,100600100,1,stamina,24,scale,0.9,Default - Heavy Thrusting Sword
+BehaviorParam_PC,100600105,1,stamina,34,scale,0.9,Default - Heavy Thrusting Sword
+BehaviorParam_PC,100600110,1,stamina,26,scale,0.9,Default - Heavy Thrusting Sword
+BehaviorParam_PC,100600115,1,stamina,36,scale,0.9,Default - Heavy Thrusting Sword
+BehaviorParam_PC,100600200,1,stamina,14,scale,0.9,Default - Heavy Thrusting Sword
+BehaviorParam_PC,100600210,1,stamina,14,scale,0.9,Default - Heavy Thrusting Sword
+BehaviorParam_PC,100600220,1,stamina,14,scale,0.9,Default - Heavy Thrusting Sword
+BehaviorParam_PC,100600230,1,stamina,14,scale,0.9,Default - Heavy Thrusting Sword
+BehaviorParam_PC,100600300,1,stamina,24,scale,0.9,Default - Heavy Thrusting Sword
+BehaviorParam_PC,100600305,1,stamina,34,scale,0.9,Default - Heavy Thrusting Sword
+BehaviorParam_PC,100600310,1,stamina,26,scale,0.9,Default - Heavy Thrusting Sword
+BehaviorParam_PC,100600315,1,stamina,36,scale,0.9,Default - Heavy Thrusting Sword
+BehaviorParam_PC,100603100,1,stamina,10,scale,0.9,Great Epee -
+BehaviorParam_PC,100603105,1,stamina,20,scale,0.9,Great Epee -
+BehaviorParam_PC,100603110,1,stamina,10,scale,0.9,Great Epee -
+BehaviorParam_PC,100603115,1,stamina,20,scale,0.9,Great Epee -
+BehaviorParam_PC,100603300,1,stamina,10,scale,0.9,Great Epee -
+BehaviorParam_PC,100603305,1,stamina,20,scale,0.9,Great Epee -
+BehaviorParam_PC,100603310,1,stamina,10,scale,0.9,Great Epee -
+BehaviorParam_PC,100603315,1,stamina,20,scale,0.9,Great Epee -
+BehaviorParam_PC,100604100,1,stamina,24,scale,0.9,Godskin Stitcher
+BehaviorParam_PC,100604105,1,stamina,17,scale,0.9,Godskin Stitcher
+BehaviorParam_PC,100604110,1,stamina,26,scale,0.9,Godskin Stitcher
+BehaviorParam_PC,100604115,1,stamina,18,scale,0.9,Godskin Stitcher
+BehaviorParam_PC,100604300,1,stamina,24,scale,0.9,Godskin Stitcher
+BehaviorParam_PC,100604305,1,stamina,17,scale,0.9,Godskin Stitcher
+BehaviorParam_PC,100604310,1,stamina,26,scale,0.9,Godskin Stitcher
+BehaviorParam_PC,100604315,1,stamina,18,scale,0.9,Godskin Stitcher
+BehaviorParam_PC,100610100,1,stamina,27,scale,0.9,Sword Lance -
+BehaviorParam_PC,100610105,1,stamina,36,scale,0.9,Sword Lance -
+BehaviorParam_PC,100610110,1,stamina,27,scale,0.9,Sword Lance -
+BehaviorParam_PC,100610115,1,stamina,36,scale,0.9,Sword Lance -
+BehaviorParam_PC,100610300,1,stamina,33,scale,0.9,Sword Lance -
+BehaviorParam_PC,100610305,1,stamina,45,scale,0.9,Sword Lance -
+BehaviorParam_PC,100610310,1,stamina,33,scale,0.9,Sword Lance -
+BehaviorParam_PC,100610315,1,stamina,45,scale,0.9,Sword Lance -
+BehaviorParam_PC,100800000,1,stamina,15,scale,0.9,Default - Curved Greatsword
+BehaviorParam_PC,100800010,1,stamina,15,scale,0.9,Default - Curved Greatsword
+BehaviorParam_PC,100800020,1,stamina,15,scale,0.9,Default - Curved Greatsword
+BehaviorParam_PC,100800030,1,stamina,15,scale,0.9,Default - Curved Greatsword
+BehaviorParam_PC,100800100,1,stamina,25,scale,0.9,Default - Curved Greatsword
+BehaviorParam_PC,100800105,1,stamina,35,scale,0.9,Default - Curved Greatsword
+BehaviorParam_PC,100800110,1,stamina,27,scale,0.9,Default - Curved Greatsword
+BehaviorParam_PC,100800115,1,stamina,19,scale,0.9,Default - Curved Greatsword
+BehaviorParam_PC,100800200,1,stamina,18,scale,0.9,Default - Curved Greatsword
+BehaviorParam_PC,100800210,1,stamina,18,scale,0.9,Default - Curved Greatsword
+BehaviorParam_PC,100800220,1,stamina,18,scale,0.9,Default - Curved Greatsword
+BehaviorParam_PC,100800230,1,stamina,18,scale,0.9,Default - Curved Greatsword
+BehaviorParam_PC,100800300,1,stamina,30,scale,0.9,Default - Curved Greatsword
+BehaviorParam_PC,100800305,1,stamina,40,scale,0.9,Default - Curved Greatsword
+BehaviorParam_PC,100800310,1,stamina,30,scale,0.9,Default - Curved Greatsword
+BehaviorParam_PC,100800315,1,stamina,20,scale,0.9,Default - Curved Greatsword
+BehaviorParam_PC,100801000,1,stamina,15,scale,0.9,Zamor Curved Sword -
+BehaviorParam_PC,100801010,1,stamina,15,scale,0.9,Zamor Curved Sword -
+BehaviorParam_PC,100801020,1,stamina,15,scale,0.9,Zamor Curved Sword -
+BehaviorParam_PC,100801030,1,stamina,15,scale,0.9,Zamor Curved Sword -
+BehaviorParam_PC,100801200,1,stamina,15,scale,0.9,Zamor Curved Sword -
+BehaviorParam_PC,100801210,1,stamina,15,scale,0.9,Zamor Curved Sword -
+BehaviorParam_PC,100801220,1,stamina,15,scale,0.9,Zamor Curved Sword -
+BehaviorParam_PC,100801230,1,stamina,15,scale,0.9,Zamor Curved Sword -
+BehaviorParam_PC,100802300,1,stamina,25,scale,0.9,Omen Cleaver -
+BehaviorParam_PC,100802305,1,stamina,35,scale,0.9,Omen Cleaver -
+BehaviorParam_PC,100802310,1,stamina,27,scale,0.9,Omen Cleaver -
+BehaviorParam_PC,100802315,1,stamina,17,scale,0.9,Omen Cleaver -
+BehaviorParam_PC,100803300,1,stamina,25,scale,0.9,Magma Wyrm's Scalesword
+BehaviorParam_PC,100803305,1,stamina,35,scale,0.9,Magma Wyrm's Scalesword
+BehaviorParam_PC,100803310,1,stamina,27,scale,0.9,Magma Wyrm's Scalesword
+BehaviorParam_PC,100803315,1,stamina,17,scale,0.9,Magma Wyrm's Scalesword
+BehaviorParam_PC,101200000,1,stamina,16,scale,0.9,Default - Warhammer
+BehaviorParam_PC,101200010,1,stamina,16,scale,0.9,Default - Warhammer
+BehaviorParam_PC,101200020,1,stamina,16,scale,0.9,Default - Warhammer
+BehaviorParam_PC,101200030,1,stamina,16,scale,0.9,Default - Warhammer
+BehaviorParam_PC,101200100,1,stamina,26,scale,0.9,Default - Warhammer
+BehaviorParam_PC,101200105,1,stamina,36,scale,0.9,Default - Warhammer
+BehaviorParam_PC,101200110,1,stamina,26,scale,0.9,Default - Warhammer
+BehaviorParam_PC,101200115,1,stamina,36,scale,0.9,Default - Warhammer
+BehaviorParam_PC,101200200,1,stamina,19,scale,0.9,Default - Warhammer
+BehaviorParam_PC,101200210,1,stamina,19,scale,0.9,Default - Warhammer
+BehaviorParam_PC,101200220,1,stamina,19,scale,0.9,Default - Warhammer
+BehaviorParam_PC,101200230,1,stamina,19,scale,0.9,Default - Warhammer
+BehaviorParam_PC,101200300,1,stamina,32,scale,0.9,Default - Warhammer
+BehaviorParam_PC,101200305,1,stamina,42,scale,0.9,Default - Warhammer
+BehaviorParam_PC,101200310,1,stamina,32,scale,0.9,Default - Warhammer
+BehaviorParam_PC,101200315,1,stamina,42,scale,0.9,Default - Warhammer
+BehaviorParam_PC,101201100,1,stamina,27,scale,0.9,Beastclaw Greathammer
+BehaviorParam_PC,101201105,1,stamina,37,scale,0.9,Beastclaw Greathammer
+BehaviorParam_PC,101201110,1,stamina,27,scale,0.9,Beastclaw Greathammer
+BehaviorParam_PC,101201115,1,stamina,37,scale,0.9,Beastclaw Greathammer
+BehaviorParam_PC,101201300,1,stamina,27,scale,0.9,Beastclaw Greathammer
+BehaviorParam_PC,101201305,1,stamina,37,scale,0.9,Beastclaw Greathammer
+BehaviorParam_PC,101201310,1,stamina,27,scale,0.9,Beastclaw Greathammer
+BehaviorParam_PC,101201315,1,stamina,37,scale,0.9,Beastclaw Greathammer
+BehaviorParam_PC,101205000,1,stamina,16,scale,0.9,Pickaxe -
+BehaviorParam_PC,101205010,1,stamina,16,scale,0.9,Pickaxe -
+BehaviorParam_PC,101205020,1,stamina,16,scale,0.9,Pickaxe -
+BehaviorParam_PC,101205030,1,stamina,16,scale,0.9,Pickaxe -
+BehaviorParam_PC,101205100,1,stamina,26,scale,0.9,Pickaxe -
+BehaviorParam_PC,101205105,1,stamina,36,scale,0.9,Pickaxe -
+BehaviorParam_PC,101205110,1,stamina,26,scale,0.9,Pickaxe -
+BehaviorParam_PC,101205115,1,stamina,36,scale,0.9,Pickaxe -
+BehaviorParam_PC,101205200,1,stamina,19,scale,0.9,Pickaxe -
+BehaviorParam_PC,101205210,1,stamina,19,scale,0.9,Pickaxe -
+BehaviorParam_PC,101205220,1,stamina,19,scale,0.9,Pickaxe -
+BehaviorParam_PC,101205230,1,stamina,19,scale,0.9,Pickaxe -
+BehaviorParam_PC,101205300,1,stamina,32,scale,0.9,Pickaxe -
+BehaviorParam_PC,101205305,1,stamina,42,scale,0.9,Pickaxe -
+BehaviorParam_PC,101205310,1,stamina,32,scale,0.9,Pickaxe -
+BehaviorParam_PC,101205315,1,stamina,42,scale,0.9,Pickaxe -
+BehaviorParam_PC,101500000,1,stamina,16,scale,0.9,Default - Greataxe
+BehaviorParam_PC,101500010,1,stamina,16,scale,0.9,Default - Greataxe
+BehaviorParam_PC,101500020,1,stamina,16,scale,0.9,Default - Greataxe
+BehaviorParam_PC,101500030,1,stamina,16,scale,0.9,Default - Greataxe
+BehaviorParam_PC,101500100,1,stamina,26,scale,0.9,Default - Greataxe
+BehaviorParam_PC,101500105,1,stamina,36,scale,0.9,Default - Greataxe
+BehaviorParam_PC,101500110,1,stamina,26,scale,0.9,Default - Greataxe
+BehaviorParam_PC,101500115,1,stamina,36,scale,0.9,Default - Greataxe
+BehaviorParam_PC,101500200,1,stamina,19,scale,0.9,Default - Greataxe
+BehaviorParam_PC,101500210,1,stamina,19,scale,0.9,Default - Greataxe
+BehaviorParam_PC,101500220,1,stamina,19,scale,0.9,Default - Greataxe
+BehaviorParam_PC,101500230,1,stamina,19,scale,0.9,Default - Greataxe
+BehaviorParam_PC,101500300,1,stamina,32,scale,0.9,Default - Greataxe
+BehaviorParam_PC,101500305,1,stamina,42,scale,0.9,Default - Greataxe
+BehaviorParam_PC,101500310,1,stamina,32,scale,0.9,Default - Greataxe
+BehaviorParam_PC,101500315,1,stamina,42,scale,0.9,Default - Greataxe
+BehaviorParam_PC,101501300,1,stamina,34,scale,0.9,Butchering Knife -
+BehaviorParam_PC,101501305,1,stamina,44,scale,0.9,Butchering Knife -
+BehaviorParam_PC,101501310,1,stamina,34,scale,0.9,Butchering Knife -
+BehaviorParam_PC,101501315,1,stamina,44,scale,0.9,Butchering Knife -
+BehaviorParam_PC,101503100,1,stamina,26,scale,0.9,Death Knight's Longhaft Axe / Crescent Moon Axe -
+BehaviorParam_PC,101503105,1,stamina,40,scale,0.9,Death Knight's Longhaft Axe / Crescent Moon Axe -
+BehaviorParam_PC,101503110,1,stamina,26,scale,0.9,Death Knight's Longhaft Axe / Crescent Moon Axe -
+BehaviorParam_PC,101503115,1,stamina,40,scale,0.9,Death Knight's Longhaft Axe / Crescent Moon Axe -
+BehaviorParam_PC,101503300,1,stamina,32,scale,0.9,Death Knight's Longhaft Axe / Crescent Moon Axe -
+BehaviorParam_PC,101503305,1,stamina,48,scale,0.9,Death Knight's Longhaft Axe / Crescent Moon Axe -
+BehaviorParam_PC,101503310,1,stamina,32,scale,0.9,Death Knight's Longhaft Axe / Crescent Moon Axe -
+BehaviorParam_PC,101503315,1,stamina,48,scale,0.9,Death Knight's Longhaft Axe / Crescent Moon Axe -
+BehaviorParam_PC,101504100,1,stamina,28,scale,0.9,Axe of Godrick
+BehaviorParam_PC,101504105,1,stamina,38,scale,0.9,Axe of Godrick
+BehaviorParam_PC,101504110,1,stamina,28,scale,0.9,Axe of Godrick
+BehaviorParam_PC,101504115,1,stamina,38,scale,0.9,Axe of Godrick
+BehaviorParam_PC,101504300,1,stamina,30,scale,0.9,Axe of Godrick
+BehaviorParam_PC,101504305,1,stamina,40,scale,0.9,Axe of Godrick
+BehaviorParam_PC,101504310,1,stamina,30,scale,0.9,Axe of Godrick
+BehaviorParam_PC,101504315,1,stamina,40,scale,0.9,Axe of Godrick
+BehaviorParam_PC,101505000,1,stamina,18,scale,0.9,BehaviorParam_PC 101505000
+BehaviorParam_PC,101505010,1,stamina,18,scale,0.9,BehaviorParam_PC 101505010
+BehaviorParam_PC,101505020,1,stamina,18,scale,0.9,BehaviorParam_PC 101505020
+BehaviorParam_PC,101505030,1,stamina,18,scale,0.9,BehaviorParam_PC 101505030
+BehaviorParam_PC,101505100,1,stamina,28,scale,0.9,BehaviorParam_PC 101505100
+BehaviorParam_PC,101505105,1,stamina,38,scale,0.9,BehaviorParam_PC 101505105
+BehaviorParam_PC,101505110,1,stamina,28,scale,0.9,BehaviorParam_PC 101505110
+BehaviorParam_PC,101505115,1,stamina,38,scale,0.9,BehaviorParam_PC 101505115
+BehaviorParam_PC,101505200,1,stamina,20,scale,0.9,BehaviorParam_PC 101505200
+BehaviorParam_PC,101505210,1,stamina,20,scale,0.9,BehaviorParam_PC 101505210
+BehaviorParam_PC,101505220,1,stamina,20,scale,0.9,BehaviorParam_PC 101505220
+BehaviorParam_PC,101505230,1,stamina,20,scale,0.9,BehaviorParam_PC 101505230
+BehaviorParam_PC,101505300,1,stamina,30,scale,0.9,BehaviorParam_PC 101505300
+BehaviorParam_PC,101505305,1,stamina,40,scale,0.9,BehaviorParam_PC 101505305
+BehaviorParam_PC,101505310,1,stamina,30,scale,0.9,BehaviorParam_PC 101505310
+BehaviorParam_PC,101505315,1,stamina,40,scale,0.9,BehaviorParam_PC 101505315
+BehaviorParam_PC,101506000,1,stamina,16,scale,0.9,Bonny Butchering Knife -
+BehaviorParam_PC,101506010,1,stamina,16,scale,0.9,Bonny Butchering Knife -
+BehaviorParam_PC,101506020,1,stamina,16,scale,0.9,Bonny Butchering Knife -
+BehaviorParam_PC,101506030,1,stamina,16,scale,0.9,Bonny Butchering Knife -
+BehaviorParam_PC,101506100,1,stamina,26,scale,0.9,Bonny Butchering Knife -
+BehaviorParam_PC,101506105,1,stamina,36,scale,0.9,Bonny Butchering Knife -
+BehaviorParam_PC,101506110,1,stamina,26,scale,0.9,Bonny Butchering Knife -
+BehaviorParam_PC,101506115,1,stamina,36,scale,0.9,Bonny Butchering Knife -
+BehaviorParam_PC,101506200,1,stamina,19,scale,0.9,Bonny Butchering Knife -
+BehaviorParam_PC,101506210,1,stamina,19,scale,0.9,Bonny Butchering Knife -
+BehaviorParam_PC,101506220,1,stamina,19,scale,0.9,Bonny Butchering Knife -
+BehaviorParam_PC,101506230,1,stamina,19,scale,0.9,Bonny Butchering Knife -
+BehaviorParam_PC,101506300,1,stamina,34,scale,0.9,Bonny Butchering Knife -
+BehaviorParam_PC,101506305,1,stamina,44,scale,0.9,Bonny Butchering Knife -
+BehaviorParam_PC,101506310,1,stamina,34,scale,0.9,Bonny Butchering Knife -
+BehaviorParam_PC,101506315,1,stamina,44,scale,0.9,Bonny Butchering Knife -
+BehaviorParam_PC,101700000,1,stamina,18,scale,0.9,Default - Great Spear
+BehaviorParam_PC,101700010,1,stamina,18,scale,0.9,Default - Great Spear
+BehaviorParam_PC,101700020,1,stamina,18,scale,0.9,Default - Great Spear
+BehaviorParam_PC,101700100,1,stamina,27,scale,0.9,Default - Great Spear
+BehaviorParam_PC,101700105,1,stamina,36,scale,0.9,Default - Great Spear
+BehaviorParam_PC,101700110,1,stamina,27,scale,0.9,Default - Great Spear
+BehaviorParam_PC,101700115,1,stamina,36,scale,0.9,Default - Great Spear
+BehaviorParam_PC,101700200,1,stamina,21,scale,0.9,Default - Great Spear
+BehaviorParam_PC,101700210,1,stamina,21,scale,0.9,Default - Great Spear
+BehaviorParam_PC,101700220,1,stamina,21,scale,0.9,Default - Great Spear
+BehaviorParam_PC,101700300,1,stamina,33,scale,0.9,Default - Great Spear
+BehaviorParam_PC,101700305,1,stamina,45,scale,0.9,Default - Great Spear
+BehaviorParam_PC,101700310,1,stamina,33,scale,0.9,Default - Great Spear
+BehaviorParam_PC,101700315,1,stamina,45,scale,0.9,Default - Great Spear
+BehaviorParam_PC,101702100,1,stamina,27,scale,0.9,Siluria's Tree / Barbed Staff-Spear -
+BehaviorParam_PC,101702105,1,stamina,36,scale,0.9,Siluria's Tree / Barbed Staff-Spear -
+BehaviorParam_PC,101702110,1,stamina,27,scale,0.9,Siluria's Tree / Barbed Staff-Spear -
+BehaviorParam_PC,101702115,1,stamina,36,scale,0.9,Siluria's Tree / Barbed Staff-Spear -
+BehaviorParam_PC,101702300,1,stamina,33,scale,0.9,Siluria's Tree / Barbed Staff-Spear -
+BehaviorParam_PC,101702305,1,stamina,45,scale,0.9,Siluria's Tree / Barbed Staff-Spear -
+BehaviorParam_PC,101702310,1,stamina,33,scale,0.9,Siluria's Tree / Barbed Staff-Spear -
+BehaviorParam_PC,101702315,1,stamina,45,scale,0.9,Siluria's Tree / Barbed Staff-Spear -
+BehaviorParam_PC,101703000,1,stamina,18,scale,0.9,Serpent-Hunter -
+BehaviorParam_PC,101703010,1,stamina,18,scale,0.9,Serpent-Hunter -
+BehaviorParam_PC,101703020,1,stamina,18,scale,0.9,Serpent-Hunter -
+BehaviorParam_PC,101703100,1,stamina,27,scale,0.9,Serpent-Hunter -
+BehaviorParam_PC,101703105,1,stamina,36,scale,0.9,Serpent-Hunter -
+BehaviorParam_PC,101703110,1,stamina,27,scale,0.9,Serpent-Hunter -
+BehaviorParam_PC,101703115,1,stamina,36,scale,0.9,Serpent-Hunter -
+BehaviorParam_PC,101703200,1,stamina,21,scale,0.9,Serpent-Hunter -
+BehaviorParam_PC,101703210,1,stamina,21,scale,0.9,Serpent-Hunter -
+BehaviorParam_PC,101703220,1,stamina,21,scale,0.9,Serpent-Hunter -
+BehaviorParam_PC,101703300,1,stamina,33,scale,0.9,Serpent-Hunter -
+BehaviorParam_PC,101703305,1,stamina,45,scale,0.9,Serpent-Hunter -
+BehaviorParam_PC,101703310,1,stamina,33,scale,0.9,Serpent-Hunter -
+BehaviorParam_PC,101703315,1,stamina,45,scale,0.9,Serpent-Hunter -
+BehaviorParam_PC,101707100,1,stamina,27,scale,0.9,Messmer Soldier's Spear / Treespear -
+BehaviorParam_PC,101707105,1,stamina,10,scale,0.9,Messmer Soldier's Spear / Treespear -
+BehaviorParam_PC,101707110,1,stamina,27,scale,0.9,Messmer Soldier's Spear / Treespear -
+BehaviorParam_PC,101707115,1,stamina,10,scale,0.9,Messmer Soldier's Spear / Treespear -
+BehaviorParam_PC,101707300,1,stamina,33,scale,0.9,Messmer Soldier's Spear / Treespear -
+BehaviorParam_PC,101707305,1,stamina,13,scale,0.9,Messmer Soldier's Spear / Treespear -
+BehaviorParam_PC,101707310,1,stamina,33,scale,0.9,Messmer Soldier's Spear / Treespear -
+BehaviorParam_PC,101707315,1,stamina,13,scale,0.9,Messmer Soldier's Spear / Treespear -
+BehaviorParam_PC,101708000,1,stamina,18,scale,0.9,Lance -
+BehaviorParam_PC,101708010,1,stamina,18,scale,0.9,Lance -
+BehaviorParam_PC,101708020,1,stamina,18,scale,0.9,Lance -
+BehaviorParam_PC,101708100,1,stamina,27,scale,0.9,Lance -
+BehaviorParam_PC,101708105,1,stamina,36,scale,0.9,Lance -
+BehaviorParam_PC,101708110,1,stamina,27,scale,0.9,Lance -
+BehaviorParam_PC,101708115,1,stamina,36,scale,0.9,Lance -
+BehaviorParam_PC,101708200,1,stamina,21,scale,0.9,Lance -
+BehaviorParam_PC,101708210,1,stamina,21,scale,0.9,Lance -
+BehaviorParam_PC,101708220,1,stamina,21,scale,0.9,Lance -
+BehaviorParam_PC,101708300,1,stamina,33,scale,0.9,Lance -
+BehaviorParam_PC,101708305,1,stamina,45,scale,0.9,Lance -
+BehaviorParam_PC,101708310,1,stamina,33,scale,0.9,Lance -
+BehaviorParam_PC,101708315,1,stamina,45,scale,0.9,Lance -
+BehaviorParam_PC,102300000,1,stamina,20,scale,0.9,Default - Colossal Weapon
+BehaviorParam_PC,102300010,1,stamina,20,scale,0.9,Default - Colossal Weapon
+BehaviorParam_PC,102300020,1,stamina,20,scale,0.9,Default - Colossal Weapon
+BehaviorParam_PC,102300100,1,stamina,30,scale,0.9,Default - Colossal Weapon
+BehaviorParam_PC,102300105,1,stamina,40,scale,0.9,Default - Colossal Weapon
+BehaviorParam_PC,102300110,1,stamina,30,scale,0.9,Default - Colossal Weapon
+BehaviorParam_PC,102300115,1,stamina,40,scale,0.9,Default - Colossal Weapon
+BehaviorParam_PC,102300200,1,stamina,24,scale,0.9,Default - Colossal Weapon
+BehaviorParam_PC,102300210,1,stamina,24,scale,0.9,Default - Colossal Weapon
+BehaviorParam_PC,102300220,1,stamina,24,scale,0.9,Default - Colossal Weapon
+BehaviorParam_PC,102300300,1,stamina,36,scale,0.9,Default - Colossal Weapon
+BehaviorParam_PC,102300305,1,stamina,48,scale,0.9,Default - Colossal Weapon
+BehaviorParam_PC,102300310,1,stamina,36,scale,0.9,Default - Colossal Weapon
+BehaviorParam_PC,102300315,1,stamina,48,scale,0.9,Default - Colossal Weapon
+BehaviorParam_PC,102301100,1,stamina,30,scale,0.9,Watchdog's Staff -
+BehaviorParam_PC,102301105,1,stamina,40,scale,0.9,Watchdog's Staff -
+BehaviorParam_PC,102301115,1,stamina,40,scale,0.9,Watchdog's Staff -
+BehaviorParam_PC,102301300,1,stamina,36,scale,0.9,Watchdog's Staff -
+BehaviorParam_PC,102301305,1,stamina,48,scale,0.9,Watchdog's Staff -
+BehaviorParam_PC,102301315,1,stamina,48,scale,0.9,Watchdog's Staff -
+BehaviorParam_PC,102302100,1,stamina,30,scale,0.9,Great Club / Shadow Sunflower Blossom -
+BehaviorParam_PC,102302105,1,stamina,40,scale,0.9,Great Club / Shadow Sunflower Blossom -
+BehaviorParam_PC,102302110,1,stamina,30,scale,0.9,Great Club / Shadow Sunflower Blossom -
+BehaviorParam_PC,102302115,1,stamina,40,scale,0.9,Great Club / Shadow Sunflower Blossom -
+BehaviorParam_PC,102302300,1,stamina,36,scale,0.9,Great Club / Shadow Sunflower Blossom -
+BehaviorParam_PC,102302305,1,stamina,48,scale,0.9,Great Club / Shadow Sunflower Blossom -
+BehaviorParam_PC,102302310,1,stamina,36,scale,0.9,Great Club / Shadow Sunflower Blossom -
+BehaviorParam_PC,102302315,1,stamina,48,scale,0.9,Great Club / Shadow Sunflower Blossom -
+BehaviorParam_PC,102303100,1,stamina,30,scale,0.9,Prelate's Inferno Crozier -
+BehaviorParam_PC,102303105,1,stamina,40,scale,0.9,Prelate's Inferno Crozier -
+BehaviorParam_PC,102303110,1,stamina,30,scale,0.9,Prelate's Inferno Crozier -
+BehaviorParam_PC,102303115,1,stamina,44,scale,0.9,Prelate's Inferno Crozier -
+BehaviorParam_PC,102303300,1,stamina,36,scale,0.9,Prelate's Inferno Crozier -
+BehaviorParam_PC,102303305,1,stamina,48,scale,0.9,Prelate's Inferno Crozier -
+BehaviorParam_PC,102303310,1,stamina,36,scale,0.9,Prelate's Inferno Crozier -
+BehaviorParam_PC,102303315,1,stamina,52,scale,0.9,Prelate's Inferno Crozier -
+BehaviorParam_PC,102304100,1,stamina,33,scale,0.9,Giant-Crusher -
+BehaviorParam_PC,102304105,1,stamina,44,scale,0.9,Giant-Crusher -
+BehaviorParam_PC,102304110,1,stamina,30,scale,0.9,Giant-Crusher -
+BehaviorParam_PC,102304115,1,stamina,40,scale,0.9,Giant-Crusher -
+BehaviorParam_PC,102304300,1,stamina,40,scale,0.9,Giant-Crusher -
+BehaviorParam_PC,102304305,1,stamina,52,scale,0.9,Giant-Crusher -
+BehaviorParam_PC,102304310,1,stamina,36,scale,0.9,Giant-Crusher -
+BehaviorParam_PC,102304315,1,stamina,48,scale,0.9,Giant-Crusher -
+BehaviorParam_PC,102306105,1,stamina,40,scale,0.9,Envoy's Greathorn -
+BehaviorParam_PC,102306115,1,stamina,40,scale,0.9,Envoy's Greathorn -
+BehaviorParam_PC,102306305,1,stamina,48,scale,0.9,Envoy's Greathorn -
+BehaviorParam_PC,102306315,1,stamina,48,scale,0.9,Envoy's Greathorn -
+BehaviorParam_PC,102307105,1,stamina,40,scale,0.9,Staff of the Avatar / Rotten Staff -
+BehaviorParam_PC,102307115,1,stamina,40,scale,0.9,Staff of the Avatar / Rotten Staff -
+BehaviorParam_PC,102307305,1,stamina,48,scale,0.9,Staff of the Avatar / Rotten Staff -
+BehaviorParam_PC,102307315,1,stamina,48,scale,0.9,Staff of the Avatar / Rotten Staff -
+BehaviorParam_PC,102308105,1,stamina,40,scale,0.9,BehaviorParam_PC 102308105
+BehaviorParam_PC,102308115,1,stamina,40,scale,0.9,BehaviorParam_PC 102308115
+BehaviorParam_PC,102308305,1,stamina,48,scale,0.9,BehaviorParam_PC 102308305
+BehaviorParam_PC,102308315,1,stamina,48,scale,0.9,BehaviorParam_PC 102308315
+BehaviorParam_PC,102309300,1,stamina,36,scale,0.9,Ghiza's Wheel -
+BehaviorParam_PC,102309305,1,stamina,48,scale,0.9,Ghiza's Wheel -
+BehaviorParam_PC,102310100,1,stamina,30,scale,0.9,Golem's Halberd -
+BehaviorParam_PC,102310105,1,stamina,40,scale,0.9,Golem's Halberd -
+BehaviorParam_PC,102310110,1,stamina,30,scale,0.9,Golem's Halberd -
+BehaviorParam_PC,102310115,1,stamina,44,scale,0.9,Golem's Halberd -
+BehaviorParam_PC,102310300,1,stamina,36,scale,0.9,Golem's Halberd -
+BehaviorParam_PC,102310305,1,stamina,48,scale,0.9,Golem's Halberd -
+BehaviorParam_PC,102310310,1,stamina,36,scale,0.9,Golem's Halberd -
+BehaviorParam_PC,102310315,1,stamina,52,scale,0.9,Golem's Halberd -
+BehaviorParam_PC,102311105,1,stamina,40,scale,0.9,BehaviorParam_PC 102311105
+BehaviorParam_PC,102311115,1,stamina,40,scale,0.9,BehaviorParam_PC 102311115
+BehaviorParam_PC,102311305,1,stamina,48,scale,0.9,BehaviorParam_PC 102311305
+BehaviorParam_PC,102311315,1,stamina,48,scale,0.9,BehaviorParam_PC 102311315
+BehaviorParam_PC,102312105,1,stamina,40,scale,0.9,Duelist Greataxe / Rotten Greataxe -
+BehaviorParam_PC,102312115,1,stamina,40,scale,0.9,Duelist Greataxe / Rotten Greataxe -
+BehaviorParam_PC,102312305,1,stamina,48,scale,0.9,Duelist Greataxe / Rotten Greataxe -
+BehaviorParam_PC,102312315,1,stamina,48,scale,0.9,Duelist Greataxe / Rotten Greataxe -
+BehaviorParam_PC,102320100,1,stamina,30,scale,0.9,Bloodfiend's Arm -
+BehaviorParam_PC,102320105,1,stamina,40,scale,0.9,Bloodfiend's Arm -
+BehaviorParam_PC,102320110,1,stamina,30,scale,0.9,Bloodfiend's Arm -
+BehaviorParam_PC,102320115,1,stamina,40,scale,0.9,Bloodfiend's Arm -
+BehaviorParam_PC,102320300,1,stamina,36,scale,0.9,Bloodfiend's Arm -
+BehaviorParam_PC,102320305,1,stamina,48,scale,0.9,Bloodfiend's Arm -
+BehaviorParam_PC,102320310,1,stamina,36,scale,0.9,Bloodfiend's Arm -
+BehaviorParam_PC,102320315,1,stamina,48,scale,0.9,Bloodfiend's Arm -
+BehaviorParam_PC,106600000,1,stamina,15,scale,0.9,Great Katana - Default
+BehaviorParam_PC,106600010,1,stamina,15,scale,0.9,Great Katana - Default
+BehaviorParam_PC,106600020,1,stamina,15,scale,0.9,Great Katana - Default
+BehaviorParam_PC,106600030,1,stamina,15,scale,0.9,Great Katana - Default
+BehaviorParam_PC,106600100,1,stamina,25,scale,0.9,Great Katana - Default
+BehaviorParam_PC,106600105,1,stamina,35,scale,0.9,Great Katana - Default
+BehaviorParam_PC,106600110,1,stamina,25,scale,0.9,Great Katana - Default
+BehaviorParam_PC,106600115,1,stamina,35,scale,0.9,Great Katana - Default
+BehaviorParam_PC,106600200,1,stamina,18,scale,0.9,Great Katana - Default
+BehaviorParam_PC,106600210,1,stamina,18,scale,0.9,Great Katana - Default
+BehaviorParam_PC,106600220,1,stamina,18,scale,0.9,Great Katana - Default
+BehaviorParam_PC,106600230,1,stamina,18,scale,0.9,Great Katana - Default
+BehaviorParam_PC,106600300,1,stamina,30,scale,0.9,Great Katana - Default
+BehaviorParam_PC,106600305,1,stamina,40,scale,0.9,Great Katana - Default
+BehaviorParam_PC,106600310,1,stamina,30,scale,0.9,Great Katana - Default
+BehaviorParam_PC,106600315,1,stamina,40,scale,0.9,Great Katana - Default
+BehaviorParam_PC,106601100,1,stamina,25,scale,0.9,Rakshasa's Great Katana -
+BehaviorParam_PC,106601105,1,stamina,35,scale,0.9,Rakshasa's Great Katana -
+BehaviorParam_PC,106601110,1,stamina,25,scale,0.9,Rakshasa's Great Katana -
+BehaviorParam_PC,106601115,1,stamina,35,scale,0.9,Rakshasa's Great Katana -
+BehaviorParam_PC,106601300,1,stamina,30,scale,0.9,Rakshasa's Great Katana -
+BehaviorParam_PC,106601305,1,stamina,40,scale,0.9,Rakshasa's Great Katana -
+BehaviorParam_PC,106601310,1,stamina,30,scale,0.9,Rakshasa's Great Katana -
+BehaviorParam_PC,106601315,1,stamina,40,scale,0.9,Rakshasa's Great Katana -
+BehaviorParam_PC,600600100,1,stamina,40,scale,0.9,BehaviorParam_PC 600600100

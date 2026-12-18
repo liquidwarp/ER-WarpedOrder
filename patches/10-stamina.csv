@@ -1,0 +1,5 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+SpEffectParam,310000,1,staminaRecoverChangeSpeed,0,set,7,Crimson Amber Medallion
+SpEffectParam,310010,1,staminaRecoverChangeSpeed,0,set,7,Crimson Amber Medallion +1
+SpEffectParam,310020,1,staminaRecoverChangeSpeed,0,set,7,Crimson Amber Medallion +2
+SpEffectParam,20370000,1,staminaRecoverChangeSpeed,0,set,7,Crimson Amber Medallion +3

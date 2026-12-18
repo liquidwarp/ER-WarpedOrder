@@ -1,0 +1,40 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+ShopLineupParam,100519,1,value,20,set,10,[Merchant Kale] Arrow
+ShopLineupParam,100520,1,value,40,set,10,[Merchant Kale] Bolt
+ShopLineupParam,100544,1,value,20,set,10,[Merchant - North Limgrave] Arrow
+ShopLineupParam,100545,1,value,40,set,10,[Merchant - North Limgrave] Bolt
+ShopLineupParam,100557,1,value,20,set,10,[Merchant - East Limgrave] Arrow
+ShopLineupParam,100560,1,value,40,set,10,[Merchant - East Limgrave] Bolt
+ShopLineupParam,100590,1,value,20,set,10,[Merchant - Coastal Cave] Arrow
+ShopLineupParam,100591,1,value,40,set,10,[Merchant - Coastal Cave] Bolt
+ShopLineupParam,100609,1,value,20,set,10,[Merchant - East Weeping Peninsula] Arrow
+ShopLineupParam,100610,1,value,40,set,10,[Merchant - East Weeping Peninsula] Bolt
+ShopLineupParam,100634,1,value,20,set,10,[Merchant - Liurnia of the Lakes] Arrow
+ShopLineupParam,100635,1,value,40,set,10,[Merchant - Liurnia of the Lakes] Bolt
+ShopLineupParam,100661,1,value,20,set,10,[Isolated Merchant - Weeping Peninsula] Arrow
+ShopLineupParam,100662,1,value,40,set,10,[Isolated Merchant - Weeping Peninsula] Bolt
+ShopLineupParam,100716,1,value,20,set,10,[Merchant - North Liurnia] Arrow
+ShopLineupParam,100717,1,value,40,set,10,[Merchant - North Liurnia] Bolt
+ShopLineupParam,100731,1,value,20,set,10,[Hermit Merchant - Leyndell] Arrow
+ShopLineupParam,100733,1,value,40,set,10,[Hermit Merchant - Leyndell] Bolt
+ShopLineupParam,100768,1,value,20,set,10,[Merchant - Altus Plateau] Arrow
+ShopLineupParam,100769,1,value,40,set,10,[Merchant - Altus Plateau] Bolt
+ShopLineupParam,100789,1,value,20,set,10,[Merchant - Mt. Gelmir] Arrow
+ShopLineupParam,100791,1,value,40,set,10,[Merchant - Mt. Gelmir] Bolt
+ShopLineupParam,100815,1,value,20,set,10,[Merchant - Caelid (Aeonia Swamp)] Arrow
+ShopLineupParam,100817,1,value,40,set,10,[Merchant - Caelid (Aeonia Swamp)] Bolt
+ShopLineupParam,100838,1,value,20,set,10,[Merchant - South Caelid] Arrow
+ShopLineupParam,100839,1,value,40,set,10,[Merchant - South Caelid] Bolt
+ShopLineupParam,100890,1,value,20,set,10,[Isolated Merchant - Dragonbarrow] Arrow
+ShopLineupParam,100892,1,value,40,set,10,[Isolated Merchant - Dragonbarrow] Bolt
+ShopLineupParam,100910,1,value,20,set,10,[Merchant - Mountaintops of the Giants] Arrow
+ShopLineupParam,100911,1,value,40,set,10,[Merchant - Mountaintops of the Giants] Bolt
+ShopLineupParam,100938,1,value,20,set,10,[Merchant - Siofra River] Arrow
+ShopLineupParam,100939,1,value,40,set,10,[Merchant - Siofra River] Bolt
+ShopLineupParam,102251,1,value,20,set,10,Arrow
+ShopLineupParam,102252,1,value,40,set,10,Bolt
+ShopLineupParam,600016,1,value,20,set,10,Arrow
+ShopLineupParam,1600117,1,value,20,set,10,Arrow
+ShopLineupParam_Recipe,32000,1,setNum,10,set,40,Bone Arrow (Fletched) - Nomadic Warrior's Cookbook [1]
+ShopLineupParam_Recipe,32001,1,setNum,10,set,40,Bone Arrow - Nomadic Warrior's Cookbook [1]
+ShopLineupParam_Recipe,32200,1,setNum,10,set,40,Bone Bolt - Nomadic Warrior's Cookbook [1]
