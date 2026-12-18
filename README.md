@@ -17,8 +17,9 @@
 
 ## Flasks
 
-- The player's **[Flasks of Crimson and Cerulean Tears](patches/91-flasks.csv)** no longer consume charges. `EquipParamGoods.isConsume` changes from 1 to 0 on all 26 charged variants through +12. Empty flasks, recovery amounts and the Wondrous Physick stay unchanged.
+- The player's **[Flasks of Crimson and Cerulean Tears](patches/91-flasks.csv)** no longer consume charges. `EquipParamGoods.isConsume` changes from 1 to 0 on all 26 charged variants through +12. Empty flasks, recovery amounts and Wondrous Physick charges stay unchanged.
 - **NPCs** retain limited HP and FP recovery. In `CharaInitParam`, 2,663 Crimson and 2,670 Cerulean references point to [consumable copies](patches/91-flasks.copies.csv) 98000-98012 and 98100-98112, respectively. This includes 24 Cerulean references in `secondaryItem_03`.
+- **[Movement](src/Game.cs).** Players and humanoid NPCs can drink from all three flasks without slowing down, including while crouching or riding Torrent.
 
 ## Arrows and bolts
 

@@ -18,7 +18,7 @@ internal sealed class Verify(byte[] stock, byte[] mod, IReadOnlyDictionary<(stri
         verify.CheckBosses();
         verify.CheckFlasks();
         verify.CheckAccessoryEffects();
-        verify.CheckPackage(result.Output, result.Graphics ?? throw new InvalidDataException("Missing graphics."));
+        verify.CheckPackage(result);
         Console.WriteLine("Regression tests passed.");
     }
 
@@ -161,11 +161,17 @@ internal sealed class Verify(byte[] stock, byte[] mod, IReadOnlyDictionary<(stri
         }
     }
 
-    private void CheckPackage(string output, Graphics.Result graphics)
+    private void CheckPackage(BuildResult result)
     {
-        Check(Directory.GetFiles(output, "*", SearchOption.AllDirectories).Length == 349, "package file count");
+        var graphics = result.Graphics ?? throw new InvalidDataException("Missing graphics.");
+        Check(Directory.GetFiles(result.Output, "*", SearchOption.AllDirectories).Length == 350, "package file count");
+        Check(File.Exists(Path.Combine(result.Output, "chr", "c0000.anibnd.dcx")), "character animation binder");
         Check(Convert.ToHexString(SHA256.HashData(mod)) == "222FB3C2051D8A755A041ADA78AC7DFD011E806C9A24BC85BA715EFB5779BD08",
             "decoded regulation digest");
-        Check(graphics.Digest == "E6FDB78DBF8357307EF1A60EA43E94411A44AAFC4BD1699DF42B7EE3C5C90DBA", "decoded assets digest");
+        Check(graphics.Digest == "E6FDB78DBF8357307EF1A60EA43E94411A44AAFC4BD1699DF42B7EE3C5C90DBA",
+            "decoded graphics digest");
+        // Vanilla animation binder with only the 19 drinking speed flags set to zero.
+        Check(result.AnimationDigest == "137D18455259966A18A57EADBB06AB3D545662BF9A18853D89D661F622AE1598",
+            "decoded drink animations");
     }
 }
