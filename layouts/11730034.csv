@@ -1,9 +1,4 @@
 Table,Width,Version,Field,Type,Offset,Bits,Shift
-AtkParam_Pc,456,4,atkSuperArmorCorrection,f32,432,0,0
-BehaviorParam_PC,32,2,stamina,s32,20,0,0
-Bullet,272,4,dist,f32,20,0,0
-Bullet,272,4,initVellocity,f32,40,0,0
-Bullet,272,4,maxVellocity,f32,52,0,0
 CharaInitParam,320,2,item_01,s32,124,0,0
 CharaInitParam,320,2,item_02,s32,128,0,0
 CharaInitParam,320,2,item_03,s32,132,0,0
