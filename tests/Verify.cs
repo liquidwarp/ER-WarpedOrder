@@ -5,8 +5,6 @@ using static System.BitConverter;
 internal sealed class Verify(byte[] stock, byte[] mod, IReadOnlyDictionary<(string Table, string Name), Field> fields)
 {
     private const int FlaskTiers = 13;
-    private const int FirstFlask = 1001;
-    private const int FirstCopy = 98000;
     private const int FirstNpcPreset = 4000;
     private readonly Dictionary<string, Binder.Table> before = Binder.Index(stock);
     private readonly Dictionary<string, Binder.Table> after = Binder.Index(mod);
@@ -19,7 +17,6 @@ internal sealed class Verify(byte[] stock, byte[] mod, IReadOnlyDictionary<(stri
         verify.CheckCamera();
         verify.CheckBosses();
         verify.CheckFlasks();
-        verify.CheckFlaskReferences();
         verify.CheckAccessory();
         verify.CheckPackage(result.Output, result.Graphics ?? throw new InvalidDataException("Missing graphics."));
         Console.WriteLine("Regression tests passed.");
@@ -42,10 +39,10 @@ internal sealed class Verify(byte[] stock, byte[] mod, IReadOnlyDictionary<(stri
         foreach (var (name, original) in before)
         {
             var patched = after[name];
-            int additions = name switch { "EquipParamGoods" => FlaskTiers, "SpEffectParam" => 1, _ => 0 };
+            int additions = name switch { "EquipParamGoods" => 2 * FlaskTiers, "SpEffectParam" => 1, _ => 0 };
             Check(patched.Count == original.Count + additions, name + " row count");
             Check(original.Rows.Keys.All(patched.Rows.ContainsKey), name + " missing row");
-            if (name == "NpcThinkParam")
+            if (name is "NpcThinkParam" or "Magic" or "SwordArtsParam")
                 Check(stock.AsSpan(original.Start, original.Size).SequenceEqual(mod.AsSpan(patched.Start, patched.Size)),
                     name + " must remain byte-identical");
         }
@@ -95,49 +92,60 @@ internal sealed class Verify(byte[] stock, byte[] mod, IReadOnlyDictionary<(stri
     {
         var goods = before["EquipParamGoods"];
         var modified = after["EquipParamGoods"];
-        for (int tier = 0; tier < FlaskTiers; tier++)
+        var copies = new Dictionary<int, int>();
+        foreach (var (first, firstCopy) in new[] { (1001, 98000), (1051, 98100) })
         {
-            int id = FirstFlask + 2 * tier;
-            var source = new RowKey(id);
-            var copy = new RowKey(FirstCopy + tier);
-            Check(Value("EquipParamGoods", source, "isConsume") == 0, $"reusable healing {id}");
-            Check(stock.AsSpan(goods.Offset(source), goods.Width).SequenceEqual(
-                mod.AsSpan(modified.Offset(copy), goods.Width)), $"NPC flask copy {id}");
-            foreach (int untouched in new[] { id - 1, id + 50 })
+            for (int tier = 0; tier < FlaskTiers; tier++)
             {
-                var row = new RowKey(untouched);
-                Check(stock.AsSpan(goods.Offset(row), goods.Width).SequenceEqual(
-                    mod.AsSpan(modified.Offset(row), goods.Width)), $"empty or FP flask {untouched}");
+                int id = first + 2 * tier;
+                var source = new RowKey(id);
+                var copy = new RowKey(firstCopy + tier);
+                copies.Add(id, copy.Id);
+
+                var expected = stock.AsSpan(goods.Offset(source), goods.Width).ToArray();
+                Check(expected.AsSpan().SequenceEqual(mod.AsSpan(modified.Offset(copy), goods.Width)),
+                    $"NPC flask copy {id}");
+                // Only the isConsume bit may change on charged player flasks.
+                Check((expected[72] & 0x80) != 0, $"stock flask consumption {id}");
+                expected[72] &= 0x7f;
+                Check(expected.AsSpan().SequenceEqual(mod.AsSpan(modified.Offset(source), goods.Width)),
+                    $"reusable player flask {id}");
+
+                var empty = new RowKey(id - 1);
+                Check(stock.AsSpan(goods.Offset(empty), goods.Width).SequenceEqual(
+                    mod.AsSpan(modified.Offset(empty), goods.Width)), $"empty flask {id - 1}");
             }
         }
+        CheckFlaskReferences(copies);
     }
 
-    private void CheckFlaskReferences()
+    private void CheckFlaskReferences(Dictionary<int, int> copies)
     {
-        // Derive expected IDs independently of the patch CSV, including secondary item slots.
-        const string table = "CharaInitParam";
-        string[] slots = ["item_01", "item_02", "item_03", "item_04"];
-        var copies = Enumerable.Range(0, FlaskTiers).ToDictionary(tier => FirstFlask + 2 * tier, tier => FirstCopy + tier);
+        // Check all ten primary and six secondary slots independently of the layout CSV.
+        var presets = before["CharaInitParam"];
+        var modified = after["CharaInitParam"];
         int redirected = 0, retained = 0;
-        foreach (var row in before[table].Rows.Keys)
+        foreach (var row in presets.Rows.Keys)
         {
-            foreach (string slot in slots)
+            var expected = stock.AsSpan(presets.Offset(row), presets.Width).ToArray();
+            foreach (var (start, count) in new[] { (124, 10), (276, 6) })
             {
-                int expected = (int)Value(table, row, slot, vanilla: true);
-                if (copies.TryGetValue(expected, out int copy))
+                for (int slot = 0; slot < count; slot++)
                 {
+                    int offset = start + slot * sizeof(int);
+                    if (!copies.TryGetValue(ToInt32(expected, offset), out int copy)) continue;
                     if (row.Id >= FirstNpcPreset)
                     {
-                        expected = copy;
+                        TryWriteBytes(expected.AsSpan(offset), copy);
                         redirected++;
                     }
                     else retained++;
                 }
-                decimal actual = Value(table, row, slot);
-                Check(actual == expected, $"preset {row} {slot} expected {expected}, found {actual}");
             }
+            Check(expected.AsSpan().SequenceEqual(mod.AsSpan(modified.Offset(row), modified.Width)),
+                $"flask references and preserved loadout {row}");
         }
-        Check(redirected == 2663 && retained == 8, $"flask references: {redirected} redirected, {retained} retained");
+        Check(redirected == 5333 && retained == 16, $"flask references: {redirected} redirected, {retained} retained");
     }
 
     private void CheckAccessory()
@@ -161,10 +169,9 @@ internal sealed class Verify(byte[] stock, byte[] mod, IReadOnlyDictionary<(stri
 
     private void CheckPackage(string output, Graphics.Result graphics)
     {
-        Check(Value("Magic", new RowKey(4000), "mp") == 5, "basic spell FP");
         Check(Value("Bullet", new RowKey(20000000), "initVellocity") == 48m, "arrow velocity");
         Check(Directory.GetFiles(output, "*", SearchOption.AllDirectories).Length == 349, "package file count");
-        Check(Convert.ToHexString(SHA256.HashData(mod)) == "3D3BE73DA6321C96821ED17B1ED240D18B5AB2945043DBD45B40492AD47BE4E7",
+        Check(Convert.ToHexString(SHA256.HashData(mod)) == "C304B828B6E6A4066BB297107196EED1E3B5CA0F07B4B698169F9F94809AC234",
             "decoded regulation digest");
         Check(graphics.Digest == "E6FDB78DBF8357307EF1A60EA43E94411A44AAFC4BD1699DF42B7EE3C5C90DBA", "decoded assets digest");
     }

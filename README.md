@@ -17,8 +17,8 @@
 
 ## Flasks and stamina recovery
 
-- The player's **[Flask of Crimson Tears](patches/91-flasks.csv)** no longer consumes charges. `EquipParamGoods.isConsume` changes from 1 to 0 on all 13 charged variants through +12. Empty flasks, Cerulean Tears and the Wondrous Physick retain their original limits.
-- **NPCs** retain limited healing through 2,663 `CharaInitParam` references redirected to [consumable copies](patches/91-flasks.copies.csv) 98000–98012.
+- The player's **[Flasks of Crimson and Cerulean Tears](patches/91-flasks.csv)** no longer consume charges. `EquipParamGoods.isConsume` changes from 1 to 0 on all 26 charged variants through +12. Empty flasks, recovery amounts and the Wondrous Physick stay unchanged.
+- **NPCs** retain limited HP and FP recovery. In `CharaInitParam`, 2,663 Crimson and 2,670 Cerulean references point to [consumable copies](patches/91-flasks.copies.csv) 98000-98012 and 98100-98112, respectively. This includes 24 Cerulean references in `secondaryItem_03`.
 - **[Crimson Amber Medallion](patches/10-stamina.csv)** through +3 adds 7 stamina per second while equipped. `SpEffectParam.staminaRecoverChangeSpeed` changes from 0 to 7 alongside the existing HP bonus.
 
 ## Heavy weapons
@@ -31,22 +31,6 @@ The changes cover greatswords, colossal swords, heavy thrusting swords, curved g
 | [157 fully charged attacks](patches/21-charged-attacks.csv) | `AtkParam_Pc.atkSuperArmorCorrection` | +10% stance damage correction |
 
 A fully charged two-handed greatsword attack drops from 40 to 36 stamina and its stance damage correction rises from 660 to 726. The bonus affects stance damage only. Integer costs round to the nearest whole point, with ties to even.
-
-## FP costs
-
-[Seven spells](patches/25-casting.csv) use 75% of their original `Magic.mp`. Glintstone Cometshard, Flame Sling and Lightning Spear receive the same reduction to `mp_charge`.
-
-| Spell | FP before | FP after |
-|---|---:|---:|
-| Glintstone Pebble | 7 | 5 |
-| Great Glintstone Shard | 12 | 9 |
-| Swift Glintstone Shard | 5 | 4 |
-| Glintstone Cometshard | 17 | 13 |
-| Glintstone Arc | 9 | 7 |
-| Flame Sling | 11 | 8 |
-| Lightning Spear | 18 | 14 |
-
-[Weapon skills](patches/26-weapon-skills.csv) cost 20% less FP across 16 `SwordArtsParam` inputs. The reduction covers Impaling Thrust, Piercing Fang, both Stamp variants, Square Off, Giant Hunt, Mighty Shot, Enchanted Shot and Sky Shot. Each input rounds separately. Stamp (Upward Cut) drops from 5 to 4 FP for L2 and from 8 to 6 FP for R2.
 
 ## Arrows and bolts
 
